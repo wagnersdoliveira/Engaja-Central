@@ -1,0 +1,31 @@
+{
+  "nome": "Engaja Empresas",
+  "handle": "@engajaempresas",
+  "selo": "ENGAJA EMPRESAS",
+  "provisorio": false,
+  "estilos": {
+    "escuro": {
+      "fundo": "#11152A",
+      "titulo": "#FFFFFF",
+      "texto": "#E7E8F2",
+      "destaque": "#8B5CF6",
+      "detalhe": "#A78BFA"
+    },
+    "claro": {
+      "fundo": "#F4F5F2",
+      "titulo": "#11152A",
+      "texto": "#202936",
+      "destaque": "#6D4AB8",
+      "detalhe": "#8B5CF6"
+    }
+  },
+  "estilo_padrao": "escuro",
+  "fonte_titulo": "DMSans-Variable.ttf",
+  "fonte_titulo_peso": "ExtraBold",
+  "fonte_texto": "DMSans-Variable.ttf",
+  "fonte_video": "Poppins-Bold.ttf",
+  "elemento": "barra",
+  "tom": "Simples, profissional, humano e direto, na 2a pessoa (você). Diagnóstico de negócio para pequenos negócios e prestadores de serviço, nunca dica genérica. Ganchos 'Seu cliente...' / 'Você ainda está...', nunca 'X dicas para'. Uma ideia por slide. Semana: segunda=Dor, quarta=Solução, sexta=Decisão, às 07h. CTA de conversão ao menos 1x/semana ('Manda IDENTIDADE/ANÁLISE no direct', 'Peça seu diagnóstico pelo WhatsApp. Link na bio.'). 9 hashtags com #EngajaEmpresas. Sem clichês, sem excesso de emoji, sem promessa de resultado. Nunca inventar prova social, cases ou números; preços iguais ao site. Projeto conceitual deve ser identificado como tal.",
+  "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/engaja/logo/engaja-logo-colorido-transparente.png",
+  "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/engaja/logo/engaja-logo-branco-transparente.png"
+}

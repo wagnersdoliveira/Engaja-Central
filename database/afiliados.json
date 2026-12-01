@@ -1,0 +1,37 @@
+{
+    "afiliados": [
+        {
+            "id": 1,
+            "nome": "Wagner Oliveira",
+            "codigo": "WAGNER",
+            "contato": "(19) 99999-9999",
+            "criado_em": "2026-11-07 01:01:07"
+        }
+    ],
+    "cliques": [
+        {
+            "codigo": "WAGNER",
+            "data": "2026-11-07 01:01:07"
+        },
+        {
+            "codigo": "WAGNER",
+            "data": "2026-11-07 01:01:07"
+        },
+        {
+            "codigo": "WAGNER",
+            "data": "2026-11-07 01:01:26"
+        }
+    ],
+    "conversoes": [
+        {
+            "codigo": "WAGNER",
+            "valor": 150.0,
+            "data": "2026-11-07 01:01:07"
+        },
+        {
+            "codigo": "WAGNER",
+            "valor": 150.0,
+            "data": "2026-11-07 01:01:26"
+        }
+    ]
+}

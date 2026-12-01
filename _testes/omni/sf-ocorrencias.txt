@@ -1,0 +1,223 @@
+﻿frontend/index.html:70:<meta name="apple-mobile-web-app-title" content="openGym">
+frontend/src/components/BackupFolderRow.jsx:7:const DEFAULT_FOLDER = 'Documents/openGym'
+frontend/src/components/BackupFolderRow.jsx:9:/* Where auto-backup puts its copies on this Android phone (#161): Documents/openGym, or a folder
+frontend/src/components/BackupFolderRow.jsx:12:   stops taking copies they go to Documents/openGym again, and this says so until the folder is
+frontend/src/components/BackupFolderRow.jsx:30:   not Documents/openGym regardless (Android QA). `keep` is AUTO_BACKUP_KEEP. */
+frontend/src/components/BackupFolderRow.jsx:34:  return t('Saves a dated copy to Documents/openGym after finishing a workout or editing a routine, and keeps the newest {0
+frontend/src/components/BackupFolderRow.jsx:54:        ? t('openGym can no longer write to ÔÇ£{0}ÔÇØ, so copies go to Documents/openGym again. Choose the folder again to 
+frontend/src/components/BackupFolderRow.jsx:55:        : t('openGym can no longer write to the chosen folder, so copies go to Documents/openGym again. Choose the folder a
+frontend/src/components/CoachConsentSheet.jsx:48:        ? t('To answer, the Coach sends this through your openGym server to {0}, an AI service outside openGym that your 
+frontend/src/components/CoachConsentSheet.jsx:49:        : t('To answer, this device sends this straight to {0}, an AI service outside openGym, with your API key:', targe
+frontend/src/components/CsvExportSheet.jsx:43:      {t('One row per set, for Excel, Sheets, your coach or another app. openGym reads it back too.')}
+frontend/src/components/DateField.jsx:1:// openGym's own date field (#809). The system <input type="date"> looked different on every
+frontend/src/components/DeleteAccount.jsx:73:      <div className="small" style={{ marginBottom: 8 }}>{t('Want a copy first? Export a backup. You can import it into openG
+frontend/src/components/DeleteAccount.jsx:110:      const r = await confirmDeviceOwner(t('Confirm itÔÇÖs you to delete your openGym account'))
+frontend/src/components/ErrorBoundary.jsx:19:  componentDidCatch(err) { console.error('openGym render error:', err) }
+frontend/src/components/ErrorBoundary.jsx:31:        <Button variant="primary" icon="reset" onClick={() => location.reload()}>{t('Reload openGym')}</Button>
+frontend/src/components/Icon.jsx:3:// openGym icon set ÔÇö hand-drawn on a 24├ù24 grid, stroke-based, single weight.
+frontend/src/components/Icon.jsx:201:  // ring for the "works with" list (smart rings). Drawn for openGym, nobody's logo.
+frontend/src/components/LostAccess.jsx:17:  ['person', t('Ask your admin'), t('Whoever runs your openGym server can make you a recovery code in the admin dashboard. Enter
+frontend/src/components/LostAccess.jsx:32:      ? <div className="small dim" style={{ marginBottom: 14, lineHeight: 1.45 }}>{t('In this app: enter the code on your openGy
+frontend/src/components/Modals.jsx:171:        history.pushState(typeof idx === 'number' ? { openGymSheet: true, idx: idx + 1 } : { openGymSheet: true }, '')
+frontend/src/components/Nfc.jsx:41:  denied: t('openGym isnÔÇÖt allowed to use NFC here.'),
+frontend/src/components/Passkeys.jsx:171:   that can open openGym itself is easier with a code (DeviceLinkSheet). */
+frontend/src/components/Passkeys.jsx:241:        {t('Scan this with the other device, or open openGym there and enter the code on the sign-in screen. It works once, for {
+frontend/src/components/Passkeys.jsx:287:        {t('On the openGym app, choose ÔÇ£Connect to my serverÔÇØ, then enter this address and the code below. It expires in 5 mi
+frontend/src/components/PasswordAuth.jsx:414:   ever sent to it ÔÇö there is no mail server behind openGym ÔÇö so it is not verified either, and a
+frontend/src/components/RoutineShare.jsx:70:      await shareLink(link.url, t('HereÔÇÖs my {0} on openGym ­ƒÆ¬', name), name)
+frontend/src/components/RoutineShare.jsx:79:      {t('A link to ÔÇ£{0}ÔÇØ. Your friend taps it and adds it to their own openGym. The routine rides inside the link, no ser
+frontend/src/components/RoutineShare.jsx:143:  'too-new': () => t('This link is from a newer openGym. Update the app to open it.'),
+frontend/src/components/RoutineShare.jsx:144:  'no-inflate': () => t('This browser canÔÇÖt open this link. Try it in the openGym app.'),
+frontend/src/components/ServerSync.jsx:86:        ? { tone: 'bad', icon: 'warning', action: 'retry', line: t('Not an openGym answer (HTTP {0})', err.status), banner: t('Y
+frontend/src/components/Tour.jsx:117:  'b-sync': () => [t('Your own server'), t('Syncing your devices through your own openGym server lives under your account. No server?
+frontend/src/components/VoiceShortcuts.jsx:19:        <div className="small muted" style={{ marginBottom: 10 }}>{t('Touch and hold the openGym icon. You can also drag a s
+frontend/src/components/VoiceShortcuts.jsx:30:          <Row icon="play" iconTint="var(--green)" title={t('ÔÇ£Start my workout in openGymÔÇØ')} subtitle={t('Starts whatÔÇ
+frontend/src/components/VoiceShortcuts.jsx:31:          <Row icon="scale" iconTint="var(--green)" title={t('ÔÇ£Log my weight in openGymÔÇØ')} subtitle={t('Siri asks for t
+frontend/src/components/VoiceShortcuts.jsx:32:          <Row icon="calendar" iconTint="var(--blue)" title={t('ÔÇ£WhatÔÇÖs my workout today in openGymÔÇØ')} />
+frontend/src/components/VoiceShortcuts.jsx:33:          <Row icon="flame" iconTint="var(--orange)" title={t('ÔÇ£HowÔÇÖs my streak in openGymÔÇØ')} />
+frontend/src/components/Wrapped.css:1:/* Your year in openGym (components/Wrapped.jsx): full screen, the app's own colours, big type.
+frontend/src/components/WrappedEntry.jsx:18:/** Home, from Dec 1 to Jan 31: "Your 2026 in openGym is ready", until it is opened or put away. */
+frontend/src/components/WrappedEntry.jsx:24:    <CardHead icon="sparkles" eyebrow={t('Your year in openGym')} title={t('Your {0} in openGym is ready ­ƒÄë', String(year))}
+frontend/src/components/ui.jsx:1:// openGym control set.
+frontend/src/index.css:2:   openGym ÔÇö design system
+frontend/src/index.css:2508:/* --- openGym date field + picker (#809, components/DateField.jsx) ---
+frontend/src/index.css:3085:/* Your year in openGym: Home's December card (components/WrappedEntry.jsx). The stories' own
+frontend/src/lib/api.js:56:  if (body && body.code === 'origin-mismatch') return t('This server only takes changes made at {0}. If you opened openGym at another address, 
+frontend/src/lib/api.js:104:  if (!body) throw failure(t('The server answered with something other than openGym data.'), 'bad-response', r.status)
+frontend/src/lib/api.js:214:        else reject(failure(t('The server answered with something other than openGym data.'), 'bad-response', xhr.status))
+frontend/src/lib/api.js:235:// never passes the OPTIONS on to openGym). A no-cors request needs no preflight and tells the two
+frontend/src/lib/api.js:242:// 'opengym', 'front' when something in front of openGym answered in its place (a redirect, a
+frontend/src/lib/api.js:244:// is just not openGym's (another app's JSON, a proxy's plain "404 page not found"), and null
+frontend/src/lib/api.js:278:  // Something answered. Whether it is openGym needs a readable answer: in the app the native
+frontend/src/lib/api.js:279:  // fetch reads /api/health past CORS. A login page or a proxy rule answering in openGym's place
+frontend/src/lib/api.js:280:  // is not a wrong address, and a page that is simply not openGym's is (#329). No readable
+frontend/src/lib/api.js:284:    return failure(t('That address answers, but a login page or proxy rule replied instead of openGym. Let /api/ through to openGym unchanged.
+frontend/src/lib/api.js:287:    return failure(t('That address answers, but it isnÔÇÖt an openGym server. Check the URL.'), 'not-opengym')
+frontend/src/lib/api.js:291:    return failure(t('Your server was reached, but it refused the appÔÇÖs request (CORS). If a reverse proxy such as Traefik adds CORS headers
+frontend/src/lib/api.js:340:  if (!data.token || !data.user) throw failure(t('The server answered with something other than openGym data.'), 'bad-response', 200)
+frontend/src/lib/app-base.js:4: * thing that assumed the site root was the API call. A reverse proxy that puts openGym under a
+frontend/src/lib/backup-media.js:32:const README = `openGym backup with photos and videos
+frontend/src/lib/backup-media.js:40:To bring it back: openGym -> Settings -> Data & backup -> Import backup, and pick this .zip as it is.
+frontend/src/lib/backup-media.js:96:const notBackup = () => Object.assign(new Error('not an openGym backup'), { code: 'not-backup' })
+frontend/src/lib/backup-media.js:104:  if (e?.code === 'not-backup' || e?.code === 'not-zip' || e?.code === 'encrypted' || e instanceof SyntaxError) return t('That file i
+frontend/src/lib/backup-media.js:112: * Throws on anything that is not an openGym backup.
+frontend/src/lib/card-draw.js:1:// What every shared picture of openGym has in common: the two formats, the light and dark looks
+frontend/src/lib/card-draw.js:69: * The footer every card ends with: the mark, "openGym" with "Gym" in the accent, and the site at
+frontend/src/lib/exercises.js:563:// catalogue (the exercises openGym shipped before v1.4.0), the common equipment, and a lift
+frontend/src/lib/fit-export.js:14:// openGym keeps a tick time per set (`at`, since v1.3.x), not a start and an end, so when a set
+frontend/src/lib/fit-export.js:17:// the session. No heart rate, no calories: openGym never had them.
+frontend/src/lib/fit-export.js:340:    [4, 'uint16', 0], [5, 'uint16', swVersion], [27, 'string', 'openGym', 16],
+frontend/src/lib/gym-places.js:26:export const USER_AGENT = 'openGym/' + (typeof __APP_VERSION__ === 'string' ? __APP_VERSION__ : 'dev') + ' (gym reminder; +https://openg
+frontend/src/lib/health-connect.js:7:// it instead of adding a second one, and anything openGym wrote can be found and removed again.
+frontend/src/lib/health-connect.js:137:/** The hub's id of one weigh-in openGym wrote: its day, and its reading unless that is '0'. */
+frontend/src/lib/health-connect.js:177: * The record ids openGym has on record as deleted: a workout or a weigh-in day removed on this
+frontend/src/lib/health-connect.js:204: * records that are gone from openGym (a deleted workout, a removed weigh-in) are removed.
+frontend/src/lib/health-connect.js:237:/** Every record this phone wrote, by type ÔÇö what "remove what openGym wrote" takes away. */
+frontend/src/lib/health-read.js:1:// What openGym takes back from the phone's health hub (#544, #127): Health Connect on Android,
+frontend/src/lib/health-read.js:12://     replacing one typed into openGym; the daily-value setting picks the day's number;
+frontend/src/lib/health-read.js:13://   - openGym's own records in the hub (what it wrote there itself) are never read back as new;
+frontend/src/lib/health-read.js:25:// Packages and bundle ids that are openGym: the app, its test build, the Apple Watch app.
+frontend/src/lib/health-read.js:28:/** Whether a record in the hub is one openGym wrote itself (by its client id or by its origin). */
+frontend/src/lib/health-read.js:85: * phone), when it was removed in openGym, or when its whole day was deleted in openGym after it
+frontend/src/lib/health-read.js:107:    if (!day && Number(deleted[d]) > r.t) continue        // the day was removed in openGym after it was taken
+frontend/src/lib/health-sync.js:88: * Writes what changed since the last sync and removes what was deleted from openGym. A no-op
+frontend/src/lib/health-sync.js:177: * Turning it off stops the writing. With `removeWritten`, what openGym wrote is taken out of
+frontend/src/lib/health-sync.js:235:// year instead, so a scale's weigh-ins from before openGym arrive too. Asked for with the weight;
+frontend/src/lib/heart-rate.js:42:// out which of them belong to which set. openGym keeps a tick per set (`at`), not a start, so a
+frontend/src/lib/hevy-id-map.js:2:// Hevy exercise_template id ÔåÆ openGym catalogue id, plus English title ÔåÆ id for CSV exports
+frontend/src/lib/import-apps.js:202:// "Name / 3x8 / 60kg / progress: lp(5lb)", one exercise a line. openGym reads the plain part
+frontend/src/lib/import-apps.js:294:    // What openGym cannot run comes along as the exercise's note: the progression, and a scheme
+frontend/src/lib/import-csv.js:13://   openGym            our own CSV export, lib/export-csv.js WORKOUT_COLUMNS (#647)
+frontend/src/lib/import-csv.js:140:  if (h.includes('exercise id') && h.includes('set type')) return 'openGym'
+frontend/src/lib/import-csv.js:579: * Read an export into workouts openGym understands, WITHOUT touching state ÔÇö the caller
+frontend/src/lib/import-csv.js:632:  const own = source === 'openGym'
+frontend/src/lib/import-hevy.js:105:// Hevy primary_muscle_group ÔåÆ openGym body-part for exercises we invent. Indexed straight from
+frontend/src/lib/import-hevy.js:344: * Hevy routine ÔåÆ openGym routine config.
+frontend/src/lib/import-hevy.js:354:    const sgMap = new Map() // Hevy superset_id ÔåÆ openGym sg token
+frontend/src/lib/integrations.js:43:    syncs: ['One row per set, plus body weight and measurements.', 'openGym can read it back in later.'],
+frontend/src/lib/integrations.js:63:// Apps people asked about that reach openGym through the phone's health store. `reads` is what
+frontend/src/lib/integrations.js:64:// openGym gets from them that way: heart rate, weigh-ins or both. No fake Connect buttons.
+frontend/src/lib/live-activity.js:155:        openApp: t('Open openGym for the next set'),
+frontend/src/lib/mobile.js:334:// "Auto-backup on changes" (Settings): a dated snapshot dropped into Documents/openGym/ ÔÇö
+frontend/src/lib/mobile.js:345:export const AUTO_BACKUP_DIR = 'openGym'
+frontend/src/lib/mobile.js:408:   { lost, lostLabel }  the folder stopped accepting copies; they go to Documents/openGym again
+frontend/src/lib/mobile.js:409:   {}                   the default, Documents/openGym */
+frontend/src/lib/mobile.js:456:/** Back to Documents/openGym; also how the warning about a lost folder is put away. */
+frontend/src/lib/modules-copy.js:16:  motivation: [t('Motivation'), t('Streaks, challenges, badges, recaps and your year in openGym.')],
+frontend/src/lib/modules.js:42:    desc: 'Streaks, challenges, badges, recaps and your year in openGym.' },
+frontend/src/lib/nav.js:23:  try { return !!globalThis.history?.state?.openGymSheet } catch { return false }
+frontend/src/lib/nfc-tags.js:1:// NFC stickers (v1.4.4): what an openGym sticker says, and what a tap on one does.
+frontend/src/lib/nfc-tags.js:14:// Safari, which hands it on as opengym://nfc?... A phone without openGym lands on that page too.
+frontend/src/lib/plan-share.js:4://  1. A small, self-contained file a friend can import into THEIR openGym ÔÇö just the
+frontend/src/lib/plan-share.js:45:const unitError = () => { throw new Error(t('this isnÔÇÖt an openGym plan file')) }
+frontend/src/lib/plan-share.js:292:  const notPlan = () => Object.assign(new Error(t('this isnÔÇÖt an openGym plan file')), { code: 'not-plan' })
+frontend/src/lib/print-doc.js:1:// The paper side of openGym: one page shell every printout shares (the weekly plan, one routine,
+frontend/src/lib/print-doc.js:5://  - the openGym logo top left, the title, a line of facts, and who it is for and when;
+frontend/src/lib/print-doc.js:154:    <div class="mast-top"><div class="brand">${LOGO_SVG}<span>openGym</span></div><div class="mast-meta">${meta}</div></div>
+frontend/src/lib/print-doc.js:160:  <div class="end keep">${esc(t('Made with openGym'))} ┬À opengym.ch${credit ? `<div class="credit" lang="en" dir="ltr">${esc(credit)}</
+frontend/src/lib/print-doc.js:215:  if (MOBILE) return printHtml(html, name || 'openGym', printOptions()).catch(() => { /* dismissed */ })
+frontend/src/lib/print-pictures.js:33:export const MEDIA_CREDIT = 'Exercise media ┬® Aliaksandr Makatserchyk, Gym visual, gymvisual.com. Media licensed for use in openGym
+frontend/src/lib/remote.js:3:// an already self-hosted openGym server instead of keeping data device-local.
+frontend/src/lib/sync-merge.js:183:    // A weigh-in typed into openGym beats one read from the phone's health hub (`src`, lib/health-read.js)
+frontend/src/lib/update.js:5:// and the check runs once per app session). GitHub is openGym's home since v1.4.0; the GitLab
+frontend/src/lib/update.js:15:const REPO = 'DuarteSantos8/openGym'
+frontend/src/lib/update.js:73: * built in: Standard (180 px, openGym-<v>.apk), Plus (240 px, openGym-Plus-<v>.apk) and HD
+frontend/src/lib/update.js:74: * (360 px, openGym-HD-<v>.apk). Each installed APK only ever updates to its own kind, so a phone
+frontend/src/lib/update.js:81: * "openGym-1ÔÇª" comes before "openGym-HD-ÔÇª" and "openGym-Plus-ÔÇª", so they land on Standard.
+frontend/src/lib/update.js:125: * Resolves once openGym is the app in front. The package installer is an activity, and Android
+frontend/src/lib/voice.js:4://   iPhone (ios/App/App/VoiceIntents.swift): "Log my weight in openGym" runs without opening the
+frontend/src/lib/watch-relay.js:2:// Side Service that runs inside the Zepp app, never inside openGym, so the two meet on the user's
+frontend/src/lib/watch-relay.js:3:// own openGym server instead: the page leaves its snapshot there and picks up what the watch sent
+frontend/src/lib/watch-relay.js:28:/** A code for the Zepp app's openGym settings page: { code, exp }. */
+frontend/src/lib/watch-settings.js:19:// Whether the phone's watch link last found a Garmin with the openGym app (WatchBridge status
+frontend/src/lib/watch-settings.js:60:/** Whether a Garmin with the openGym app was there the last time the link looked. */
+frontend/src/lib/watch-sync.js:544: * The Apple Health sync ids of workouts deleted in openGym (S.deleted, newest first), for the watch
+frontend/src/lib/wrapped-cards.js:1:// "Your year in openGym": the year's numbers (lib/wrapped.js yearStats) as story cards, and each
+frontend/src/lib/wrapped-cards.js:95:  cards.push({ id: 'intro', kicker: t('Your year in openGym'), big: String(y), bigKind: 'number', title: t('Grab a shake. This one is
+frontend/src/lib/wrapped-cards.js:192:  cards.push({ id: 'summary', kicker: t('Your {0} in openGym', String(y)), big: '', bigKind: 'none', title: t('That is a wrap. See y
+frontend/src/lib/wrapped-copy.js:1:// The December notification's words (Your year in openGym), in English: the keys the locale packs
+frontend/src/lib/wrapped-copy.js:5:  title: 'Your {0} in openGym is ready ­ƒÄë',
+frontend/src/lib/wrapped-notify.js:1:// The one December notification on the phones (Your year in openGym, lib/wrapped.js): a local
+frontend/src/lib/wrapped.js:1:// "Your year in openGym" (v1.4.5): a look back at one calendar year, story by story.
+frontend/src/seasonal/christmas.jsx:523:    <p className="xm-reveal-text">{t('Whatever you celebrate, even if it is mostly a day on the sofa: thank you for training with 
+frontend/src/sheets.jsx:608:      {t('Liftoscript progressions come along as notes on the exercises. openGym doesnÔÇÖt run them.')}
+frontend/src/sheets.jsx:639:    if (parsed.error === 'opengym') { toast(t('ThatÔÇÖs an openGym backup or plan file. Use Import backup, or import it on the Plan screen.'))
+frontend/src/sheets.jsx:1369:      href={'https://github.com/DuarteSantos8/openGym/issues/new?template=exercise.yml&exercise=' + encodeURIComponent(ex.id + ', ' + ex.n)}>
+frontend/src/sheets.jsx:3322:    name={'opengym-workout-' + day + '.png'} shareTitle={w.name || 'openGym'}
+frontend/src/store/useStore.js:501:       'error'   it answered with a failure: 5xx, 403, 413, a page that is not openGym's
+frontend/src/views/CoachSetup.jsx:3:// Two answers. "Use my self-hosted openGym" hands the whole thing to the paired server ÔÇö the
+frontend/src/views/CoachSetup.jsx:150:  const current = coachLocal?.mode === 'server' ? t('Runs on your openGym server')
+frontend/src/views/CoachSetup.jsx:161:      <Row icon="rocket" iconTint="var(--indigo)" title={t('Use my self-hosted openGym')}
+frontend/src/views/GymReminder.jsx:35:    <p>{t('To notice that you walked into your gym while openGym is closed, the phone needs to let it see your location in the backg
+frontend/src/views/GymReminder.jsx:36:    <p style={{ marginTop: 8 }}>{t('The phone itself watches the gyms you added and only wakes openGym when you arrive. No tracking 
+frontend/src/views/GymReminder.jsx:50:const noLocation = () => t('Location isnÔÇÖt allowed for openGym. You can change that in the phoneÔÇÖs settings.')
+frontend/src/views/GymReminder.jsx:108:        if (p?.background !== 'granted') { toast(t('Without background location the phone canÔÇÖt spot your gym while openGym is cl
+frontend/src/views/GymReminder.jsx:114:        if (n.display !== 'granted') toast(t('Notifications are off for openGym, so the reminder has nowhere to show up.'))
+frontend/src/views/GymReminder.jsx:129:    <Section footer={t('Walk into one of your gyms and openGym nudges you to hit Start. Once a day at most, and never when you alre
+frontend/src/views/GymReminder.jsx:154:      ? t('Precise location is off for openGym. Turn it on in the phoneÔÇÖs settings, or your gym canÔÇÖt be spotted.')
+frontend/src/views/GymReminder.jsx:162:      : t('Android can take up to half an hour to notice you walked in. Set openGymÔÇÖs battery use to Unrestricted and the phone t
+frontend/src/views/GymReminder.jsx:362:    {gymsOf(S).length > 0 && <Section footer={t('Arrive here, tap a check-in sticker or start a workout here, and openGym uses this
+frontend/src/views/Integrations.jsx:22:/* Settings ÔåÆ Integrations (v1.4.4): one directory of what openGym can talk to, grouped, each card
+frontend/src/views/Integrations.jsx:29:export const MCP_DOCS = 'https://github.com/DuarteSantos8/openGym/blob/main/mcp/README.md'
+frontend/src/views/Integrations.jsx:30:export const INTEGRATIONS_DOCS = 'https://github.com/DuarteSantos8/openGym/blob/main/docs/INTEGRATIONS.md'
+frontend/src/views/Integrations.jsx:134:        if (status === 'device') return infoSheet(card, t('This one lives in the openGym phone app: Apple Health on iPhone, Health
+frontend/src/views/Integrations.jsx:140:        if (status === 'server') return infoSheet(card, t('Webhooks are sent by your own openGym server, so they need one. Connect
+frontend/src/views/Integrations.jsx:146:        if (status === 'server') return infoSheet(card, t('The MCP server runs next to your own openGym server and reads your data
+frontend/src/views/Integrations.jsx:181:    subtitle: t('openGym stops writing and reading. What it already wrote can stay there as your data, or go.'),
+frontend/src/views/Integrations.jsx:201:    ? t('No extra connection needed: they write to {0}, and openGym reads from there.', store)
+frontend/src/views/Integrations.jsx:202:    : t('No extra connection needed: they write to Apple Health or Health Connect, and the openGym phone app reads from there.')}>
+frontend/src/views/Integrations.jsx:221:    <p className="intg-lead">{t('{0} has no direct line to openGym, and it does not need one.', w.name)}</p>
+frontend/src/views/Integrations.jsx:225:        subtitle={t('{0} saves to Apple Health on iPhone or Health Connect on Android. openGym reads from there.', w.name)} />
+frontend/src/views/Integrations.jsx:226:      <Row title={t('What openGym reads')} subtitle={t(READS[w.reads])} />
+frontend/src/views/Integrations.jsx:227:      <Row title={t('What it does not do')} subtitle={t('Workouts logged in openGym go to the health store, not back into {0} itse
+frontend/src/views/Integrations.jsx:231:      : <p className="intg-note">{t('Install the openGym app on your phone to use this.')}</p>}
+frontend/src/views/Integrations.jsx:264:        {trouble && <Row icon="warning" iconTint="var(--orange)" title={t('Permission withdrawn')} subtitle={t('openGym can no lon
+frontend/src/views/Login.jsx:92:        {t('This demo runs entirely in your browser on example data. Nothing is sent anywhere. Passkey sign-in and sync across your device
+frontend/src/views/Login.jsx:126:        ? t("This browser doesn't do passkeys, but you can still use openGym locally on this device.")
+frontend/src/views/MobileOnboarding.jsx:2:// everything on this device, or connect to a self-hosted openGym server instead. See
+frontend/src/views/MobileOnboarding.jsx:121:        ? t('Open Settings ÔåÆ Account ÔåÆ ÔÇ£Pair the mobile appÔÇØ on your openGym site in a browser and enter the new code 
+frontend/src/views/MobileOnboarding.jsx:122:        : t('Open Settings ÔåÆ Account ÔåÆ ÔÇ£Pair the mobile appÔÇØ on the openGym site youÔÇÖre already signed into, then en
+frontend/src/views/MobileOnboarding.jsx:145:    <h1 className="t-large" style={{ fontWeight: 700, margin: '10px 0 4px' }}>openGym</h1>
+frontend/src/views/MobileOnboarding.jsx:151:      <div className="muted" style={{ marginBottom: 34 }}>{t('How do you want to use openGym?')}</div>
+frontend/src/views/MobileOnboarding.jsx:156:        {t('Local keeps everything on this phone. Connecting syncs to your own openGym server instead. You can switch later in
+frontend/src/views/PermissionSteps.jsx:19:    body: t('openGym can tap you on the shoulder when a rest is over, even with the phone locked in your pocket.'),
+frontend/src/views/PermissionSteps.jsx:25:    body: t('openGym can save every workout and weigh-in to Apple Health, and your Apple Watch can show your heart rate while yo
+frontend/src/views/Plan.jsx:162:        { icon: 'share', label: t('Export plan file'), sub: t('A small file a friend can import into their own openGym. Routines only, non
+frontend/src/views/Plan.jsx:273:    message: t('Your coach gives up control of this week: openGym owns the queue from here on and repeats these sessions by itself once th
+frontend/src/views/RoutineEdit.jsx:592:      {/* A link a friend taps to add this routine to their own openGym (components/RoutineShare.jsx). */}
+frontend/src/views/Settings.jsx:766:        <Section footer={!canVibrate && iPhone ? t('iPhone doesnÔÇÖt let openGym vibrate. A sound or a flash does the job.') : null}>
+frontend/src/views/Settings.jsx:1124:              title={updateInfo?.hasUpdate ? t('Update to openGym v{0}', updateInfo.latestVersion) : t('Check for updates')}
+frontend/src/views/Settings.jsx:1155:      <Section title={t('Support openGym')} footer={play ? undefined : t('openGym is free: no ads, no subscriptions, no tracking. A c
+frontend/src/views/Settings.jsx:1156:        {MOBILE && ios && <Row icon="star" iconTint="var(--orange)" title={t('Rate openGym on the App Store')} accessory="chevron"
+frontend/src/views/Settings.jsx:1158:        {play && <Row icon="star" iconTint="var(--orange)" title={t('Rate openGym on Google Play')} accessory="chevron"
+frontend/src/views/Settings.jsx:1175:          subtitle={t('to install openGym as a full-screen app.') + ' ' + (user ? t('Your data syncs with your profile. Sign in anywh
+frontend/src/views/Settings.jsx:1181:        openGym v{__APP_VERSION__} ┬À {t('free & open source (AGPL v3)')}<br />
+frontend/src/views/Settings.jsx:1182:        <a href="https://github.com/DuarteSantos8/openGym" target="_blank" rel="noopener">{t('Source code')}</a><br />
+frontend/src/views/Settings.jsx:1185:        Media licensed for use in openGym only; see <a href="https://github.com/DuarteSantos8/openGym/blob/main/NOTICE.md" target="_b
+frontend/src/views/Settings.jsx:1208:          <Row icon="cloud" iconTint="var(--indigo)" title={t('Connect to my server')} subtitle={t('Sync this device to your own self
+frontend/src/views/Settings.jsx:1215:          <Row icon="rocket" iconTint="var(--indigo)" title={t('Self-host openGym')} subtitle={t('Passkey sign-in, sync across your d
+frontend/src/views/Settings.jsx:1221:          <Row icon="qr" iconTint="var(--blue)" title={t('Pair the mobile app')} subtitle={t('Connect the openGym app on your phone t
+frontend/src/views/Settings.jsx:1333:      <div className="dim small sp-version">openGym v{__APP_VERSION__}</div>
+frontend/src/views/Settings.jsx:1473:// Your year in openGym (lib/wrapped.js): one notification on Dec 1, on unless switched off here.
+frontend/src/views/Settings.jsx:1479:  return <Row icon="sparkles" iconTint="var(--acc)" title={t('Your year in openGym')} subtitle={t('One notification on 1 December whe
+frontend/src/views/Settings.jsx:1480:    <Switch checked={on} onChange={() => update(s => { s.wrappedNotify = !on })} aria-label={t('Your year in openGym')} />
+frontend/src/views/Settings.jsx:1554:      <Row icon="bell" iconTint="var(--red)" title={t('Push notifications')} subtitle={t('Rest-timer alerts, even if openGym is close
+frontend/src/views/Settings.jsx:1849:    stopSub: t('What openGym already wrote can stay in Health Connect as your data, or be removed from it.'),
+frontend/src/views/Settings.jsx:1856:    stopSub: t('What openGym already wrote can stay in Apple Health as your data, or be removed from it.'),
+frontend/src/views/Settings.jsx:1863:  if (!MOBILE) return <Section><Row icon="info" iconTint="var(--grey)" title={t('This lives in the openGym phone app.')} /></Section>
+frontend/src/views/Settings.jsx:1866:    <p className="sect-f">{t('Your watch or scale writes here too? Garmin, COROS, Fitbit, Withings, Oura and friends reach openGym th
+frontend/src/views/Settings.jsx:1899:    return page ? <Section><Row icon="info" iconTint="var(--grey)" title={t('Not on this phone')} subtitle={t('This phone has no heal
+frontend/src/views/Settings.jsx:1957:      footer={[h.on && c.footer, h.on && ios && airpods && t('AirPods Pro 3 or Powerbeats Pro 2 in? Your iPhone measures the heart ra
+frontend/src/views/WatchSettings.jsx:46:    : !link.installed ? t('openGym is not on your Apple Watch yet. Install it in the Watch app.')
+frontend/src/views/WatchSettings.jsx:48:    : t('openGym is on your Apple Watch') + '. ' + (status?.at
+frontend/src/views/WatchSettings.jsx:50:      : t('The watch hasnÔÇÖt checked in yet. Open openGym on it once.'))
+frontend/src/views/WatchSettings.jsx:66:      <Section footer={t('Start a workout on the phone and openGym pops up on your wrist.')}>
+frontend/src/views/Workout.jsx:1726:  const openGymMenu = () => menuSheet({
+frontend/src/views/Workout.jsx:1753:        gymSwitchable && { icon: 'house', label: t('Gym'), sub: gymNow ? gymLabel(gymNow) : t('Pick a gym'), onClick: openGymMenu },
+frontend/src/views/Workout.jsx:2407:        ? <button type="button" className="whdr-gym" onClick={openGymMenu} aria-label={t('Gym: {0}', gymShown)}><Icon name="house" />{
+frontend/src/views/ZeppSettings.jsx:2:// the watches paired. The watch's Side Service lives in the Zepp app, so it reaches openGym through
+frontend/src/views/ZeppSettings.jsx:3:// this server (lib/watch-relay.js, docs/ZEPP_OS.md): the code below goes into the openGym watch
+frontend/src/views/ZeppSettings.jsx:56:    <Section footer={err || t('Amazfit and other Zepp OS watches talk to openGym through this server. Pair one and your workouts sh
+frontend/src/views/ZeppSettings.jsx:59:    {pair && <Section title={t('Pairing code')} footer={t('In the Zepp app, open the openGym watch appÔÇÖs settings and type in thi
+frontend/src/views/settings-pages.js:26:  // Settings ÔåÆ Integrations (v1.4.4): the directory of what openGym talks to (views/Integrations.jsx).
+frontend/src/views/settings-pages.js:62:  // Signed in to a server: a Zepp OS watch reaches openGym through it (lib/watch-relay.js).

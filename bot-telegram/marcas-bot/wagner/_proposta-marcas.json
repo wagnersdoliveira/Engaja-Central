@@ -1,0 +1,31 @@
+{
+  "nome": "Wagner Oliveira",
+  "handle": "@wagneroliveiramusic",
+  "selo": "W.O · VOZ & PROPÓSITO",
+  "provisorio": false,
+  "estilos": {
+    "escuro": {
+      "fundo": "#0E1422",
+      "titulo": "#F0EDE4",
+      "texto": "#C9CCD3",
+      "destaque": "#C9A24B",
+      "detalhe": "#C9A24B"
+    },
+    "claro": {
+      "fundo": "#F5F1E8",
+      "titulo": "#242424",
+      "texto": "#4A4740",
+      "destaque": "#647C8C",
+      "detalhe": "#B69A62"
+    }
+  },
+  "estilo_padrao": "escuro",
+  "fonte_titulo": "PlayfairDisplay-Variable.ttf",
+  "fonte_titulo_peso": "Bold",
+  "fonte_texto": "DMSans-Variable.ttf",
+  "fonte_video": "Poppins-SemiBold.ttf",
+  "elemento": "colchete",
+  "tom": "Acolhedor, didático, inspirador e autêntico. Fé, música, voz e propósito. Nunca inventar testemunho, história pessoal ou fala que o Wagner não disse. Evitar tom institucional e clichês gospel.",
+  "logo_claro": null,
+  "logo_escuro": null
+}

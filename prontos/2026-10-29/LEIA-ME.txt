@@ -1,0 +1,11 @@
+Artes salvas em 29/10/2026
+
+ENGAJA EMPRESAS
+- Serie 2 (posts 23-11 a 08-01): 20 posts, uma pasta por post (numero - data - etapa - titulo).
+  Cada pasta tem os slides (slide-01.jpg...) e a legenda.txt pronta para copiar.
+  Atencao: posts 03, 06, 12, 15 e 20 tem o campo [NUMERO REAL] - preencher com os dados da Fashion Store antes de publicar.
+  Os slides estao em resolucao de previa (480x600). Para postar em alta, exporte do original.
+- Canva - Solucao: carrossel de 7 slides exportado do Canva em PNG (qualidade pro).
+
+FASHION STORE
+- Cards de Natal - Kits (feitos em 27-10): 6 cards 1080x1350 prontos para feed.

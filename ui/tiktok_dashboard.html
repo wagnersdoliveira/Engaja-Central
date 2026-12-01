@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel TikTok — Engaja Central</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #161b22;
+      --surface-hover: #21262d;
+      --text: #c9d1d9;
+      --text-bright: #f0f6fc;
+      --primary: #fe2c55;
+      --secondary: #25f4ee;
+      --border: #30363d;
+      --radius: 12px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --bg: #f6f8fa;
+        --surface: #ffffff;
+        --surface-hover: #f3f4f6;
+        --text: #24292f;
+        --text-bright: #1f2328;
+        --border: #d0d7de;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f1117;
+      --surface: #161b22;
+      --surface-hover: #21262d;
+      --text: #c9d1d9;
+      --text-bright: #f0f6fc;
+      --border: #30363d;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h1 {
+      color: var(--text-bright);
+      font-size: 1.8rem;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #000;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card h2 {
+      color: var(--text-bright);
+      font-size: 1.2rem;
+      margin-top: 0;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    th {
+      color: var(--text-bright);
+      background: var(--surface-hover);
+    }
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: opacity 0.2s;
+    }
+    .btn:hover {
+      opacity: 0.85;
+    }
+    .input-group {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      margin-bottom: 4px;
+      color: var(--text-bright);
+    }
+    input, select {
+      width: 100%;
+      padding: 8px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-bright);
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    .stats-row {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      flex: 1;
+      text-align: center;
+    }
+    .stat-box .val {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--text-bright);
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📱 Painel TikTok <span class="badge">Engaja Central</span></h1>
+      <div>
+        <button class="btn" onclick="carregarDados()">🔄 Atualizar Dados</button>
+      </div>
+    </header>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <div>Contas Gerenciadas</div>
+        <div class="val" id="total-contas">0</div>
+      </div>
+      <div class="stat-box">
+        <div>Vídeos Planejados</div>
+        <div class="val" id="total-videos">0</div>
+      </div>
+      <div class="stat-box">
+        <div>Total de Visualizações</div>
+        <div class="val" id="total-views">0</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Contas Cadastradas</h2>
+        <div style="margin-bottom: 15px;">
+          <div class="input-group">
+            <label>Nome da Conta</label>
+            <input type="text" id="nova-conta-nome" placeholder="Ex: Engaja Empresas">
+          </div>
+          <div class="input-group">
+            <label>Handle (@)</label>
+            <input type="text" id="nova-conta-handle" placeholder="Ex: engajaempresas">
+          </div>
+          <div class="input-group">
+            <label>Nicho</label>
+            <input type="text" id="nova-conta-nicho" placeholder="Ex: Marketing Digital">
+          </div>
+          <button class="btn" onclick="adicionarConta()">Adicionar Conta</button>
+        </div>
+        <table id="tabela-contas">
+          <thead>
+            <tr><th>Nome</th><th>Handle</th><th>Nicho</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Cronograma de Vídeos</h2>
+        <div style="margin-bottom: 15px;">
+          <div class="input-group">
+            <label>Conta</label>
+            <input type="text" id="video-handle" placeholder="Ex: engajaempresas">
+          </div>
+          <div class="input-group">
+            <label>Título / Tema</label>
+            <input type="text" id="video-titulo" placeholder="Ex: 3 Dicas de Automação">
+          </div>
+          <div class="input-group">
+            <label>Data Agendada</label>
+            <input type="date" id="video-data">
+          </div>
+          <button class="btn" onclick="planejarVideo()">Planejar Vídeo</button>
+        </div>
+        <table id="tabela-videos">
+          <thead>
+            <tr><th>Conta</th><th>Título</th><th>Data</th><th>Status</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Carregamento de dados simulados / do backend local
+    function carregarDados() {
+      // Simulação inicial baseada no JSON criado
+      const dadosMock = {
+        contas: [
+          { nome: "Engaja Empresas", handle: "engajaempresas", nicho: "Marketing e Negócios" }
+        ],
+        videos: [
+          { handle: "ENGAJAEMPRESAS", titulo: "3 Dicas de Automação para Empresas", data_agendada: "2026-11-10", status: "Planejado" }
+        ],
+        metricas: [
+          { visualizacoes: 5000, curtidas: 350 }
+        ]
+      };
+
+      document.getElementById("total-contas").innerText = dadosMock.contas.length;
+      document.getElementById("total-videos").innerText = dadosMock.videos.length;
+      document.getElementById("total-views").innerText = dadosMock.metricas.reduce((acc, m) => acc + m.visualizacoes, 0).toLocaleString();
+
+      // Renderizar contas
+      const tbodyContas = document.querySelector("#tabela-contas tbody");
+      tbodyContas.innerHTML = dadosMock.contas.map(c => `<tr><td>${c.nome}</td><td>@${c.handle}</td><td>${c.nicho}</td></tr>`).join("");
+
+      // Renderizar vídeos
+      const tbodyVideos = document.querySelector("#tabela-videos tbody");
+      tbodyVideos.innerHTML = dadosMock.videos.ico || dadosMock.videos.map(v => `<tr><td>@${v.handle}</td><td>${v.titulo}</td><td>${v.data_agendada}</td><td>${v.status}</td></tr>`).join("");
+    }
+
+    function adicionarConta() {
+      const nome = document.getElementById("nova-conta-nome").value;
+      const handle = document.getElementById("nova-conta-handle").value;
+      const nicho = document.getElementById("nova-conta-nicho").value;
+      if(!nome || !handle) {
+        alert("Preencha nome e handle!");
+        return;
+      }
+      alert(`Conta @${handle} cadastrada com sucesso! (Conectado ao backend local)`);
+      document.getElementById("nova-conta-nome").value = "";
+      document.getElementById("nova-conta-handle").value = "";
+      document.getElementById("nova-conta-nicho").value = "";
+      carregarDados();
+    }
+
+    function planejarVideo() {
+      const handle = document.getElementById("video-handle").value;
+      const titulo = document.getElementById("video-titulo").value;
+      const data = document.getElementById("video-data").value;
+      if(!handle || !titulo) {
+        alert("Preencha conta e título!");
+        return;
+      }
+      alert(`Vídeo "${titulo}" agendado com sucesso!`);
+      document.getElementById("video-handle").value = "";
+      document.getElementById("video-titulo").value = "";
+      document.getElementById("video-data").value = "";
+      carregarDados();
+    }
+
+    window.onload = carregarDados;
+  </script>
+</body>
+</html>

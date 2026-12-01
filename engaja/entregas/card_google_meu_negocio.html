@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Engaja Empresas - Google Meu Negócio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #11152A;
+            --accent-color: #8B5CF6;
+            --accent-light: #A78BFA;
+            --text-white: #FFFFFF;
+            --text-dim: #A1A1AA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            width: 1080px;
+            height: 1350px;
+            background-color: var(--bg-color);
+            color: var(--text-white);
+            position: relative;
+            overflow: hidden;
+            padding: 80px 60px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .logo-icon {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .logo-icon span {
+            display: block;
+            height: 6px;
+            background-color: var(--text-white);
+            border-radius: 2px;
+        }
+
+        .logo-icon span:nth-child(1) { width: 100%; opacity: 0.6; }
+        .logo-icon span:nth-child(2) { width: 100%; opacity: 0.8; }
+        .logo-icon span:nth-child(3) { width: 100%; background-color: var(--accent-color); }
+
+        .logo-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 900;
+            font-size: 24px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .header-bar {
+            width: 180px;
+            height: 4px;
+            background-color: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        /* Title */
+        .title-container {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .title-container h1 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 900;
+            font-size: 72px;
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        /* Comparison Area */
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 80px 1fr;
+            gap: 20px;
+            flex-grow: 1;
+            position: relative;
+        }
+
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .col-header {
+            font-weight: 900;
+            font-size: 28px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            text-transform: uppercase;
+        }
+
+        .col-left .col-header {
+            background-color: rgba(255, 255, 255, 0.05);
+            color: var(--text-dim);
+        }
+
+        .col-right .col-header {
+            background-color: rgba(139, 92, 246, 0.2);
+            color: var(--accent-light);
+            border: 1px solid var(--accent-color);
+        }
+
+        /* Comparison Rows */
+        .row-item {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 25px;
+            border-radius: 12px;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .row-label {
+            font-weight: 900;
+            font-size: 16px;
+            color: var(--accent-light);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .row-text {
+            font-size: 20px;
+            line-height: 1.4;
+        }
+
+        /* Center Icons */
+        .center-icons {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            padding-top: 80px;
+        }
+
+        .arrow-right {
+            width: 0; 
+            height: 0; 
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            border-left: 20px solid var(--accent-color);
+            opacity: 0.5;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 40px;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: var(--text-dim);
+            font-style: italic;
+        }
+
+        .handle {
+            font-weight: 700;
+            font-size: 20px;
+            color: var(--accent-light);
+        }
+
+        /* Decoration */
+        .circle-decor {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+            top: -200px;
+            right: -200px;
+            z-index: 0;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="circle-decor"></div>
+
+        <div class="header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="logo-text">Engaja Empresas</div>
+            </div>
+            <div class="header-bar"></div>
+        </div>
+
+        <div class="title-container">
+            <h1>Google Meu Negócio<br><span style="color: var(--accent-color);">Mudou o Jogo</span></h1>
+        </div>
+
+        <div class="comparison-grid">
+            <!-- Coluna ANTES -->
+            <div class="column col-left">
+                <div class="col-header">Antes: SEO Local</div>
+                
+                <div class="row-item">
+                    <div class="row-label">Palavra-Chave</div>
+                    <div class="row-text">Foco em termos exatos e categorias principais.</div>
+                </div>
+
+                <div class="row-item">
+                    <div class="row-label">Perfil</div>
+                    <div class="row-text">Dados básicos e descrição resolviam o trabalho.</div>
+                </div>
+
+                <div class="row-item">
+                    <div class="row-label">Ranking</div>
+                    <div class="row-text">Disputa centrada em proximidade e relevância.</div>
+                </div>
+            </div>
+
+            <!-- Setas Centrais -->
+            <div class="center-icons">
+                <div class="arrow-right"></div>
+                <div class="arrow-right"></div>
+                <div class="arrow-right"></div>
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Coluna AGORA -->
+            <div class="column col-right">
+                <div class="col-header">Agora: SEO + GEO + AEO</div>
+                
+                <div class="row-item">
+                    <div class="row-label">Contexto</div>
+                    <div class="row-text">Intenção de busca e jornada do usuário.</div>
+                </div>
+
+                <div class="row-item">
+                    <div class="row-label">Geolocalização</div>
+                    <div class="row-text">Dados dinâmicos e comportamento em tempo real.</div>
+                </div>
+
+                <div class="row-item">
+                    <div class="row-label">AEO (AI Search)</div>
+                    <div class="row-text">Otimização para respostas de IA e busca generativa.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="tagline">"Marcas que comunicam. Conteúdos que conectam."</div>
+            <div class="handle">@engajaempresas</div>
+        </div>
+    </div>
+</body>
+</html>

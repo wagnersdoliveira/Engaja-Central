@@ -1,0 +1,37 @@
+{
+  "name": "engaja-preview",
+  "displayName": "Engaja Preview",
+  "version": "1.2.0",
+  "publisher": "engaja",
+  "description": "Painel de visualização de artes da Engaja Central e processamento de mídia",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "engaja.processarMidia",
+        "title": "Engaja: Processar e Transcrever Mídia"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "engaja.processarMidia",
+          "group": "navigation"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "engaja.processarMidia",
+          "when": "view == workbench.view.explorer",
+          "group": "navigation"
+        }
+      ]
+    }
+  }
+}

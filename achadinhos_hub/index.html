@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achadinhos Hub · Máquina de Vendas & Criadores de Vídeo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        hub: {
+                            bg: '#0b0f19',
+                            card: '#111827',
+                            border: '#374151',
+                            primary: '#3b82f6',
+                            accent: '#10b981'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-hub-bg text-slate-100 font-sans min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-hub-card border-b border-hub-border px-8 py-4 flex items-center justify-between shadow-lg">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-orange-500 via-pink-600 to-purple-600 flex items-center justify-center font-bold text-white text-lg shadow-md">🚀</div>
+            <div>
+                <h1 class="font-bold text-lg text-white">Achadinhos Hub <span class="text-xs px-2 py-0.5 rounded bg-purple-500/20 text-purple-400 border border-purple-500/30">Máquina Suprema v7.0</span></h1>
+                <p class="text-xs text-slate-400">Links Afiliados Oficiais + Acesso Direto à Loja Original + Gerador de Vídeo</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="acionarGeradorEAtualizar()" id="btn-atualizar" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-md transition flex items-center gap-2">
+                🔄 Sincronizar Lojas & Ofertas
+            </button>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-xs font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Sistema Ativo (Porta 8090)
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl mx-auto w-full p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- Coluna 1 & 2: Vitrine com Links Originais e Gerador de Vídeo -->
+        <div class="lg:col-span-2 bg-hub-card border border-hub-border rounded-2xl p-6 shadow-xl flex flex-col gap-5">
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <div class="flex items-center gap-2">
+                    <h2 class="text-sm font-bold text-slate-200 uppercase tracking-wider">🔥 Vitrine Integrada (Clique para Ver Anúncio Original)</h2>
+                    <span id="contador-produtos" class="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 text-[10px] font-mono">0 produtos</span>
+                </div>
+                <div class="flex gap-2 flex-wrap">
+                    <input type="text" id="busca-termo" placeholder="Buscar produto..." class="bg-[#030712] border border-hub-border rounded-xl px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500" oninput="filtrarCuradoria()">
+                    <select id="filtro-mkt" class="bg-[#030712] border border-hub-border rounded-xl px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500" onchange="filtrarCuradoria()">
+                        <option value="Todos">Todas as Lojas</option>
+                        <option value="Mercado Livre">Mercado Livre</option>
+                        <option value="Shopee">Shopee</option>
+                        <option value="TikTok Shop">TikTok Shop</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Lista de Produtos -->
+            <div id="lista-curadoria" class="grid grid-cols-1 md:grid-cols-2 gap-4 overflow-y-auto max-h-[580px] pr-1">
+                <!-- Carregado via API -->
+            </div>
+        </div>
+
+        <!-- Coluna 3: Painel de Copies e Criação de Vídeos -->
+        <div class="bg-hub-card border border-hub-border rounded-2xl p-6 shadow-xl flex flex-col gap-5">
+            <h2 class="text-sm font-bold text-slate-200 uppercase tracking-wider">🎬 Central de Vídeos & Copies</h2>
+
+            <div class="bg-[#030712] border border-hub-border rounded-xl p-3 flex flex-col gap-2">
+                <span class="text-[11px] font-bold text-slate-400 uppercase">Status do Criativo:</span>
+                <p id="info-criativo" class="text-xs text-cyan-300 font-medium">Selecione um produto ao lado para gerar o vídeo ou copy.</p>
+            </div>
+
+            <!-- Botão de Gerar Vídeo Real via Backend -->
+            <button onclick="gerarVideoProdutoAtual()" id="btn-gerar-video" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-bold text-xs shadow-md transition flex items-center justify-center gap-2" disabled>
+                🎥 Criar Roteiro e Vídeo (Reels/TikTok)
+            </button>
+
+            <div>
+                <div class="flex items-center justify-between mb-1.5">
+                    <label class="text-xs text-slate-400">Copy Otimizada para Copiar e Colar:</label>
+                    <button onclick="copiarTudo()" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold transition flex items-center gap-1">
+                        📋 Copiar Copy
+                    </button>
+                </div>
+                <textarea id="output-preview" readonly rows="8" class="w-full bg-[#030712] border border-hub-border rounded-xl p-3 text-xs text-emerald-400 font-mono focus:outline-none" placeholder="Clique em '✨ Gerar Copy para Postagem' em qualquer produto..."></textarea>
+            </div>
+
+            <!-- Conversor Manual de Links -->
+            <div class="border-t border-hub-border pt-3 flex flex-col gap-2.5">
+                <h3 class="text-xs font-bold text-slate-300 uppercase">Conversor Manual Rápido</h3>
+                <input type="text" id="link-manual" placeholder="Cole o link cru aqui..." class="w-full bg-[#030712] border border-hub-border rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-blue-500 font-mono">
+                <button onclick="converterLinkManual()" class="w-full py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs transition">
+                    🔗 Gerar Link Afiliado Vinculado
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 text-xs text-slate-500 border-t border-hub-border mt-auto">
+        Achadinhos Hub · Vínculo automático com contas oficiais (ML, Shopee, TikTok) + Acesso direto ao anúncio original.
+    </footer>
+
+    <!-- Script da Máquina Suprema -->
+    <script>
+        let produtosCurados = [];
+        let produtoSelecionado = null;
+
+        async function carregarProdutos() {
+            const container = document.getElementById('lista-curadoria');
+            const btnAtualizar = document.getElementById('btn-atualizar');
+
+            btnAtualizar.disabled = true;
+            btnAtualizar.innerHTML = '⏳ Sincronizando Contas...';
+            container.innerHTML = `<div class="col-span-2 flex flex-col items-center justify-center py-20 gap-3"><div class="w-8 h-8 border-4 border-purple-500 border-t-transparent rounded-full animate-spin"></div><p class="text-xs text-slate-400 font-medium">Buscando ofertas sincronizadas...</p></div>`;
+
+            try {
+                const response = await fetch('/api/produtos?t=' + new Date().getTime());
+                if (!response.ok) throw new Error('Erro ao carregar da API');
+                produtosCurados = await response.json();
+
+                document.getElementById('busca-termo').value = '';
+                document.getElementById('filtro-mkt').value = 'Todos';
+
+                renderizarCuradoria(produtosCurados);
+            } catch (error) {
+                console.error(error);
+                container.innerHTML = `<p class="text-xs text-red-400 col-span-2 text-center py-12">Erro ao conectar com o servidor. Certifique-se de que o server.py está rodando na porta 8090.</p>`;
+            } finally {
+                btnAtualizar.disabled = false;
+                btnAtualizar.innerHTML = '🔄 Sincronizar Lojas & Ofertas';
+            }
+        }
+
+        async function acionarGeradorEAtualizar() {
+            await carregarProdutos();
+        }
+
+        function renderizarCuradoria(produtos) {
+            const container = document.getElementById('lista-curadoria');
+            document.getElementById('contador-produtos').innerText = `${produtos.length} produtos`;
+            container.innerHTML = '';
+
+            if (produtos.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-500 col-span-2 text-center py-12">Nenhum produto encontrado.</p>`;
+                return;
+            }
+
+            produtos.forEach(p => {
+                let badgeColor = 'bg-blue-500/10 text-blue-400 border-blue-500/30';
+                if (p.marketplace === 'Shopee') badgeColor = 'bg-orange-500/10 text-orange-400 border-orange-500/30';
+                if (p.marketplace === 'TikTok Shop') badgeColor = 'bg-pink-500/10 text-pink-400 border-pink-500/30';
+
+                const card = document.createElement('div');
+                card.className = "bg-[#030712] border border-hub-border rounded-xl p-4 flex flex-col justify-between gap-3 shadow-md hover:border-blue-500/50 transition";
+                card.innerHTML = `
+                    <div class="flex gap-3 items-start">
+                        <img src="${p.imagem}" alt="${p.titulo}" class="w-16 h-16 rounded-lg object-cover border border-hub-border flex-shrink-0">
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${badgeColor} border">${p.marketplace}</span>
+                                <span class="text-xs font-bold text-emerald-400">${p.desconto}</span>
+                            </div>
+                            <h3 class="text-xs font-bold text-white leading-snug mb-1 line-clamp-2">${p.titulo}</h3>
+                            <div class="flex items-center justify-between mt-1">
+                                <span class="text-xs font-mono text-cyan-300 font-semibold">${p.preco}</span>
+                                <a href="${p.url_original}" target="_blank" class="text-[11px] text-blue-400 hover:text-blue-300 underline flex items-center gap-1 font-medium">
+                                    🔗 Ver Anúncio Original ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5 pt-2 border-t border-hub-border">
+                        <span class="text-[10px] text-slate-400 flex items-center gap-1">🎬 Criativo sugerido: <strong class="text-slate-300">${p.tipo_criativo}</strong></span>
+                        <button onclick='gerarCopyProduto(${JSON.stringify(p)})' class="w-full py-2 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/40 text-xs font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
+                            ✨ Gerar Copy para Postagem (Link Afiliado Vinculado)
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function filtrarCuradoria() {
+            const termo = document.getElementById('busca-termo').value.toLowerCase();
+            const marketplace = document.getElementById('filtro-mkt').value;
+
+            const filtrados = produtosCurados.filter(p => {
+                const matchTermo = p.titulo.toLowerCase().includes(termo) || p.categoria.toLowerCase().includes(termo);
+                const matchMkt = marketplace === 'Todos' || p.marketplace === marketplace;
+                return matchTermo && matchMkt;
+            });
+
+            renderizarCuradoria(filtrados);
+        }
+
+        function gerarCopyProduto(p) {
+            produtoSelecionado = p;
+            document.getElementById('btn-gerar-video').disabled = false;
+
+            const outputArea = document.getElementById('output-preview');
+            const infoCriativo = document.getElementById('info-criativo');
+
+            infoCriativo.innerHTML = `✅ <strong class="text-white">${p.titulo}</strong> selecionado!<br><span class="text-purple-400">Pronto para gerar roteiro e vídeo.</span>`;
+
+            const copy = `🔥 [ACHADINHO IMPERDÍVEL] (${p.marketplace}) — ${p.desconto}\n\n📦 Produto: ${p.titulo}\n💰 Preço: ${p.preco}\n\n👉 Garanta o seu com desconto e frete no link:\n${p.link_afiliado}\n\n#achadinhos #promoção #${p.marketplace.toLowerCase().replace(/\s+/g, '')} #ofertas #desconto\n--------------------------------------------------\n\n`;
+            outputArea.value = copy;
+            outputArea.scrollTop = 0;
+        }
+
+        async function gerarVideoProdutoAtual() {
+            if (!produtoSelecionado) {
+                alert('Selecione um produto na vitrine primeiro clicando em "Gerar Copy para Postagem".');
+                return;
+            }
+
+            const btnVideo = document.getElementById('btn-gerar-video');
+            btnVideo.disabled = true;
+            btnVideo.innerHTML = '⏳ Gerando Vídeo & Roteiro...';
+
+            try {
+                const response = await fetch('/api/gerar-video', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(produtoSelecionado)
+                });
+
+                const resultado = await response.json();
+                if (resultado.sucesso) {
+                    alert(`Sucesso! 🎥 Roteiro e criativo de vídeo gerados pelo servidor no arquivo:\n${resultado.arquivo}`);
+                } else {
+                    alert('Erro ao gerar vídeo: ' + resultado.erro);
+                }
+            } catch (err) {
+                console.error(err);
+                alert('Erro de conexão com o servidor.');
+            } finally {
+                btnVideo.disabled = false;
+                btnVideo.innerHTML = '🎥 Criar Roteiro e Vídeo (Reels/TikTok)';
+            }
+        }
+
+        function converterLinkManual() {
+            const link = document.getElementById('link-manual').value.trim();
+            const outputArea = document.getElementById('output-preview');
+            if (!link) { alert('Cole um link válido.'); return; }
+
+            let mkt = 'Mercado Livre';
+            let linkFinal = '';
+
+            if (link.includes('shopee')) {
+                mkt = 'Shopee';
+                linkFinal = link.includes('?') ? link + '&aff_tracked=true&aff_source=engaja_shopee' : link + '?aff_tracked=true&aff_source=engaja_shopee';
+            } else if (link.includes('tiktok')) {
+                mkt = 'TikTok Shop';
+                linkFinal = link.includes('?') ? link + '&tiktok_aff_ref=engajacentral_shop' : link + '?tiktok_aff_ref=engajacentral_shop';
+            } else {
+                mkt = 'Mercado Livre';
+                linkFinal = link.includes('?') ? link + '&matt_tool=engajacentral' : link + '?matt_tool=endgajacentral';
+            }
+
+            outputArea.value = `🔗 LINK AFILIADO CONVERTIDO (${mkt}):\n${linkFinal}\n\n--------------------------------------------------\n\n` + outputArea.value;
+            document.getElementById('link-manual').value = '';
+        }
+
+        function copiarTudo() {
+            const outputArea = document.getElementById('output-preview');
+            if (!outputArea.value) {
+                alert('Nenhuma copy gerada para copiar.');
+                return;
+            }
+            outputArea.select();
+            document.execCommand('copy');
+            alert('Copy copiada para a área de transferência!');
+        }
+
+        // Inicializar
+        carregarProdutos();
+    </script>
+</body>
+</html>

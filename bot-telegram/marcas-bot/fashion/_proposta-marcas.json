@@ -1,0 +1,31 @@
+{
+  "nome": "Fashion Store Campinas",
+  "handle": "@fashion_store_campinas",
+  "selo": "FASHION STORE CAMPINAS",
+  "contato": "WhatsApp (19) 97129-8930 · fale com a Dany",
+  "provisorio": true,
+  "estilos": {
+    "claro": {
+      "fundo": "#FBE7D7",
+      "titulo": "#AA4A4A",
+      "texto": "#552525",
+      "destaque": "#F574AC",
+      "detalhe": "#AA4A4A"
+    },
+    "escuro": {
+      "fundo": "#552525",
+      "titulo": "#FBE7D7",
+      "texto": "#FED6E1",
+      "destaque": "#F574AC",
+      "detalhe": "#FAAEC8"
+    }
+  },
+  "estilo_padrao": "claro",
+  "fonte_titulo": "Poppins-Regular.ttf",
+  "fonte_texto": "Poppins-Regular.ttf",
+  "fonte_video": "Poppins-SemiBold.ttf",
+  "elemento": "barra",
+  "logo_claro": "~/Documents/Engaja-Central/marcas/fashion/logo/fashion-store-logo-transparente.png",
+  "logo_escuro": "~/Documents/Engaja-Central/marcas/fashion/logo/fashion-store-logo-transparente.png",
+  "tom": "Loja local de Campinas (revendedora autônoma Grupo Boticário + moda íntima). Vende por Direct, WhatsApp e loja online 'Minha Loja' do Boticário. Tom próximo, feminino, acolhedor e humanizado - a Dany aparece como pessoa por trás da loja. Produtos: perfumaria/cosméticos O Boticário e Eudora (~60%), moda íntima (~35%), alguns infantis. Frases curtas e calorosas, como nas artes já feitas ('Cuide da sua pele como ela merece!', 'Ela vai se apaixonar!', 'Me chame no direct!'). Toda legenda termina com como comprar: 'Chame no Direct ou no WhatsApp (19) 97129-8930 - fale com a Dany'. Nunca inventar preço, desconto, estoque, prazo de entrega ou depoimento; usar só o que for informado. Não reproduzir logos/artes oficiais do Boticário/Eudora como se fossem da loja. Perfil iniciante (≈50 seguidores): priorizar Reels, prova social real, bastidores e a vendedora em cena; separar campanhas por nicho (perfumaria x moda íntima)."
+}

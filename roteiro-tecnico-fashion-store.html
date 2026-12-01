@@ -1,0 +1,307 @@
+<title>Roteiro Técnico — Agente WhatsApp Fashion Store</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --accent: #F574AC;
+  --accent-dark: #B8336A;
+  --surface: #f8fafc;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --fg: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #F574AC;
+    --accent-dark: #ff8fc1;
+    --surface: #111827;
+    --border: #1f2937;
+    --card: #111827;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #F574AC;
+  --accent-dark: #ff8fc1;
+  --surface: #111827;
+  --border: #1f2937;
+  --card: #111827;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Poppins, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding-block: 2rem max(16px, env(safe-area-inset-top, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3, h4 { font-family: Poppins, sans-serif; line-height: 1.25; margin-top: 0; }
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.75rem; }
+h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem; }
+h4 { font-size: 1rem; font-weight: 600; margin-bottom: 0.4rem; }
+p { margin: 0 0 1rem 0; }
+.small { font-size: 0.875rem; color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875rem; background: var(--surface); padding: 0.15rem 0.4rem; border-radius: 4px; }
+.section { max-width: 720px; margin: 0 auto 3rem auto; }
+.tag { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.8rem; font-weight: 600; color: var(--fg); margin-bottom: 1rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; }
+.card h3 { margin-top: 0; }
+ol, ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+li { margin-bottom: 0.5rem; }
+code { font-family: var(--mono-family, ui-monospace); font-size: 0.9rem; }
+pre { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; margin: 1rem 0; }
+pre code { background: none; padding: 0; }
+.step { border-left: 3px solid var(--accent); padding-left: 1rem; margin: 1rem 0; }
+.warn { background: #fef3c7; border: 1px solid #f59e0b; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+.ok { background: #d1fae5; border: 1px solid #10b981; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+.pendente { color: var(--accent-dark); font-weight: 700; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.footer { border-top: 1px solid var(--border); padding-top: 2rem; color: var(--muted); font-size: 0.9rem; max-width: 720px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<main class="section">
+  <h1>Roteiro Técnico — Agente WhatsApp Fashion Store</h1>
+  <p class="small">Instalação self-hosted: VPS + Evolution API + Typebot + OmniRoute local · Piloto gratuito confirmado</p>
+
+  <div class="tag">Marca: Fashion Store Campinas</div>
+  <div class="tag">WhatsApp da loja: (19) 97129-8930</div>
+  <div class="tag">OmniRoute: 192.168.0.22:20128</div>
+
+  <div class="warn">
+    <strong>Aviso importante:</strong> Eu <strong>não tenho acesso</strong> a links de afiliados da Boticário, Quem Disse Berenice? ou qualquer programa de afiliados. Não invente links nem preços. A base de conhecimento abaixo está preenchida <strong>sem preços</strong>; você deve preencher com os dados reais do ciclo vigente da loja antes de ativar o teste.
+  </div>
+
+  <div class="card">
+    <h2>01. Base de conhecimento da loja (sem preços — preencher com dados reais)</h2>
+    <table>
+      <thead><tr><th>Item</th><th>Conteúdo (preencher)</th></tr></thead>
+      <tbody>
+        <tr><td>Produtos Boticário (ciclo vigente)</td><td class="pendente">[lista de produtos sem preço]</td></tr>
+        <tr><td>Produtos Quem Disse, Berenice? (ciclo vigente)</td><td class="pendente">[lista de produtos sem preço]</td></tr>
+        <tr><td>Produtos moda íntima</td><td class="pendente">[lista de produtos sem preço]</td></tr>
+        <tr><td>Tamanhos disponíveis (moda íntima)</td><td class="pendente">[ex: P, M, G, GG]</td></tr>
+        <tr><td>Famílias olfativas (perfumes)</td><td class="pendente">[floral, amadeirado, cítrico, oriental]</td></tr>
+        <tr><td>Formas de pagamento</td><td class="pendente">[Pix, cartão, boleto, etc.]</td></tr>
+        <tr><td>Frete e entrega (Campinas)</td><td class="pendente">[valor, regiões, grátis acima de X]</td></tr>
+        <tr><td>Política de troca e devolução</td><td class="pendente">[prazo e condições]</td></tr>
+        <tr><td>Horário de funcionamento</td><td class="pendente">[ex: 9h às 19h]</td></tr>
+        <tr><td>Endereço da loja física</td><td class="pendente">[endereço completo]</td></tr>
+        <tr><td>WhatsApp da loja</td><td>(19) 97129-8930</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>02. Fluxo de conversa (Typebot)</h2>
+    <ol>
+      <li><strong>Saudação:</strong> "Oi! Seja bem-vinda(o) à Fashion Store Campinas. Em que posso ajudar hoje? Perfumes, maquiagem ou moda íntima?"</li>
+      <li><strong>Se perfumes/maquiagem:</strong> "Qual ocasião? Dia a dia, trabalho, festa ou presente? E qual tipo de produto você procura?"</li>
+      <li><strong>Se moda íntima:</strong> "Qual peça? Sutiã, calcinha, conjunto ou pijama? E o tamanho que você costuma usar?"</li>
+      <li><strong>Recomendação:</strong> o agente sugere produtos da base de conhecimento (sem preço, ou com preço se você preencher) e direciona para o WhatsApp da loja para fechar.</li>
+      <li><strong>Agendamento/visita:</strong> "Quer passar na loja para ver pessoalmente?"</li>
+      <li><strong>Qualificação:</strong> coleta nome, telefone e interesse.</li>
+      <li><strong>Transbordo:</strong> "Quer falar com a atendente? Transfiro com o resumo do que você pediu."</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>03. Infraestrutura (o que contratar)</h2>
+    <table>
+      <thead><tr><th>Item</th><th>Especificação</th><th>Custo mensal estimado</th></tr></thead>
+      <tbody>
+        <tr><td>VPS</td><td>Ubuntu 22.04 ou 24.04, 2 vCPUs, 4 GB RAM, SSD, no Brasil (SP)</td><td>R$ 55–70</td></tr>
+        <tr><td>Número virtual dedicado</td><td>DDD 19 (Campinas) ou outro local, para WhatsApp Business API</td><td>R$ 11–33</td></tr>
+        <tr><td>Mensagens Meta (WhatsApp API)</td><td>Primeiras 1.000 mensagens de serviço grátis/mês</td><td>R$ 0*</td></tr>
+        <tr><td>Typebot self-hosted</td><td>Instalado no seu VPS, sem assinatura</td><td>R$ 0</td></tr>
+        <tr><td>Evolution API</td><td>Instalado no seu VPS, gerencia instâncias WhatsApp</td><td>R$ 0</td></tr>
+        <tr><td>OmniRoute (IA)</td><td>Já rodando localmente em 192.168.0.22:20128</td><td>R$ 0</td></tr>
+      </tbody>
+    </table>
+    <p class="small">*Depois da franquia: R$ 0,035 por mensagem de serviço; R$ 0,3217 por mensagem de marketing.</p>
+  </div>
+
+  <div class="card">
+    <h2>04. Passo a passo da instalação no VPS</h2>
+
+    <div class="step">
+      <h3>Passo 1 — Alugar o VPS</h3>
+      <p>Contrate um VPS no Brasil (ex.: Locaweb, KingHost, Serverspace, LuraHosting) com Ubuntu 22.04 LTS, 2 vCPUs, 4 GB RAM, 50 GB SSD.</p>
+      <p class="small">Anote o IP do VPS, usuário root e senha.</p>
+    </div>
+
+    <div class="step">
+      <h3>Passo 2 — Conectar ao VPS</h3>
+      <pre><code>ssh root@IP_DO_SEU_VPS</code></pre>
+    </div>
+
+    <div class="step">
+      <h3>Passo 3 — Instalar Docker e Docker Compose</h3>
+      <pre><code>apt update && apt upgrade -y
+apt install -y curl wget git unzip
+curl -fsSL https://get.docker.com -o get-docker.sh
+sh get-docker.sh
+apt install -y docker-compose-plugin
+docker --version
+docker compose version</code></pre>
+    </div>
+
+    <div class="step">
+      <h3>Passo 4 — Criar pasta do projeto</h3>
+      <pre><code>mkdir -p /opt/fashion-bot
+cd /opt/fashion-bot</code></pre>
+    </div>
+
+    <div class="step">
+      <h3>Passo 5 — Instalar Evolution API</h3>
+      <p>Evolution API gerencia a conexão do número do WhatsApp e expõe webhooks para receber mensagens.</p>
+      <pre><code>mkdir evolution-api
+cd evolution-api
+cat &gt; docker-compose.yml &lt;&lt; 'EOF'
+version: '3.8'
+services:
+  evolution-api:
+    image: atendimento/evolution-api:latest
+    container_name: evolution-api
+    ports:
+      - "8080:8080"
+    environment:
+      - SERVER_PORT=8080
+      - AUTHENTICATION_API_KEY=fashion_store_2026
+      - DATA_DATABASE_PROVIDER=sqlite
+    volumes:
+      - ./data:/evolution/api/data
+    restart: always
+EOF
+docker compose up -d
+cd ..</code></pre>
+      <p class="small">Acesse: http://IP_DO_VPS:8080 — gerencie instâncias WhatsApp por aqui.</p>
+    </div>
+
+    <div class="step">
+      <h3>Passo 6 — Conectar o número da Fashion Store no Evolution API</h3>
+      <ol>
+        <li>No painel da Evolution API, crie uma nova instância chamada <code>fashion-store</code>.</li>
+        <li>Escaneie o QR Code com o WhatsApp do número dedicado (não o número pessoal da loja).</li>
+        <li>Anote a <code>INSTANCE_ID</code> e a <code>API_KEY</code> geradas.</li>
+      </ol>
+    </div>
+
+    <div class="step">
+      <h3>Passo 7 — Instalar Typebot (self-hosted)</h3>
+      <p>Typebot constrói o fluxo de conversa e se comunica com o Evolution API via webhook.</p>
+      <pre><code>mkdir typebot
+cd typebot
+cat &gt; docker-compose.yml &lt;&lt; 'EOF'
+version: '3.8'
+services:
+  typebot-builder:
+    image: baptistearno/typebot.io:latest-builder
+    container_name: typebot-builder
+    ports:
+      - "3000:3000"
+    environment:
+      - DATABASE_URL=file:./data/db
+      - NEXTAUTH_SECRET=typebot_secret_2026
+      - NEXTAUTH_URL=http://IP_DO_VPS:3000
+      - NEXT_PUBLIC_VIEWER_URL=http://IP_DO_VPS:3000
+    volumes:
+      - ./data/builder:/app/data
+    restart: always
+  typebot-viewer:
+    image: baptistearno/typebot.io:latest-viewer
+    container_name: typebot-viewer
+    ports:
+      - "3001:3001"
+    environment:
+      - DATABASE_URL=file:./data/db
+      - NEXTAUTH_SECRET=typebot_secret_2026
+      - NEXTAUTH_URL=http://IP_DO_VPS:3001
+      - NEXT_PUBLIC_VIEWER_URL=http://IP_DO_VPS:3001
+    volumes:
+      - ./data/viewer:/app/data
+    restart: always
+EOF
+docker compose up -d
+cd ..</code></pre>
+      <p class="small">Acesse o builder: http://IP_DO_VPS:3000 — crie o fluxo da Fashion Store aqui.</p>
+    </div>
+
+    <div class="step">
+      <h3>Passo 8 — Conectar Typebot ao Evolution API</h3>
+      <p>No Typebot, configure o bloco de WhatsApp com os dados da instância criada no Evolution API:</p>
+      <ul>
+        <li>Base URL: http://IP_DO_VPS:8080</li>
+        <li>Instance ID: fashion-store (ou o que você criou)</li>
+        <li>API Key: fashion_store_2026 (ou a que você definiu)</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <h3>Passo 9 — Conectar o Typebot ao OmniRoute (IA)</h3>
+      <p>No fluxo do Typebot, adicione um passo que envia a mensagem do usuário para o OmniRoute local e recebe a resposta.</p>
+      <pre><code># Exemplo de webhook Typebot → OmniRoute
+POST http://192.168.0.22:20128/v1/chat/completions
+Headers:
+  Content-Type: application/json
+Body:
+{
+  "model": "engaja-agente",
+  "messages": [
+    {"role": "system", "content": "Você é um atendente da Fashion Store Campinas. Responda baseado nos produtos do ciclo vigente. Não invente preços."},
+    {"role": "user", "content": "{{mensagem_do_cliente}}"}
+  ]
+}</code></pre>
+      <p class="small">O OmniRoute responde com o texto da IA, que o Typebot envia de volta para o WhatsApp via Evolution API.</p>
+    </div>
+
+    <div class="step">
+      <h3>Passo 10 — Testar o agente</h3>
+      <ol>
+        <li>Envie uma mensagem de WhatsApp para o número dedicado da Fashion Store.</li>
+        <li>Verifique se o Evolution API recebe a mensagem.</li>
+        <li>Verifique se o Typebot processa o fluxo.</li>
+        <li>Verifique se o OmniRoute retorna uma resposta coerente.</li>
+        <li>Confirme que a resposta chega ao cliente no WhatsApp.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="warn">
+    <h3>Regras obrigatórias da marca Fashion Store (não pular)</h3>
+    <ul>
+      <li>Usar sempre fotos reais dos produtos; nunca produto gerado por IA.</li>
+      <li>Preço só do ciclo vigente — muda a cada ciclo, não reutilizar preço antigo.</li>
+      <li>Toda peça passa pela revisão do Wagner (e da esposa dele) antes de publicar.</li>
+      <li>Nunca citar marcas PMG aqui.</li>
+    </ul>
+  </div>
+
+  <div class="ok">
+    <h3>Custo total estimado para ativar o piloto (1 loja)</h3>
+    <p><strong>R$ 66 a R$ 103 por mês</strong> (VPS dividido + número virtual + mensagens dentro da franquia grátis).</p>
+    <p>Se você cobrar R$ 300/mês de mensalidade depois do teste, sobra boa margem.</p>
+  </div>
+
+  <div class="footer">
+    Fonte: roteiro montado com base nos preços pesquisados de mercado (VPS, número virtual, Meta WhatsApp API, outubro 2026). Valores são referências — confirme antes de contratar.
+  </footer>
+</main>
+</body>
+</html>

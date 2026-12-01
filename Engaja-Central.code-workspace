@@ -1,0 +1,95 @@
+{
+	"folders": [
+		{
+			"name": "Engaja-Central",
+			"path": "."
+		},
+		{
+			"name": "Blog Smart Care",
+			"path": "OmniRoute/Smart Care/smart-care-blog"
+		},
+		{
+			"name": "PMG Flexo",
+			"path": "pmg-flexo-site"
+		},
+		{
+			"name": "OmniRoute",
+			"path": "OmniRoute"
+		},
+		{
+			"name": "OmniRoute-Kit",
+			"path": "OmniRoute-Kit"
+		},
+		{
+			"name": "OmniRoute-Kit 2",
+			"path": "OmniRoute-Kit 2"
+		}
+	],
+	"settings": {
+		"python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+		"python.terminal.useEnvFile": true,
+		"editor.formatOnSave": true,
+		"files.trimTrailingWhitespace": true,
+		"files.insertFinalNewline": true,
+		"files.exclude": {
+			"**/__pycache__": true,
+			"**/*.pyc": true,
+			"**/.venv": true
+		},
+		"search.exclude": {
+			"**/.venv": true,
+			"**/venv": true,
+			"**/node_modules": true
+		},
+		"liveServer.settings.multiRootWorkspaceName": "Engaja-Central",
+		"git.ignoreLimitWarning": true,
+		"powershell.cwd": "Engaja-Central",
+		"actionButtons": {
+			"defaultColor": "white",
+			"reloadButton": null,
+			"loadNpmCommands": false,
+			"commands": [
+				{
+					"name": "$(dashboard) Central Engaja",
+					"tooltip": "Abre a Central Engaja (agenda, fila, desempenho, receitas) aqui no VS Code",
+					"useVsCodeApi": true,
+					"command": "simpleBrowser.show",
+					"args": [
+						"http://localhost:5600"
+					]
+				},
+				{
+					"name": "$(sparkle) Usar CLAUDE",
+					"tooltip": "Extensao do Claude passa a usar sua conta do Claude (gasta a cota do plano). Depois clique em Recarregar.",
+					"color": "#D97757",
+					"singleInstance": true,
+					"command": "python E:/Engaja-Central/_ferramentas/alternar-ia/alternar.py claude"
+				},
+				{
+					"name": "$(rocket) Usar ENGAJA (gratis)",
+					"tooltip": "Extensao do Claude passa a usar o OmniRoute (Engaja-Agente, gratis). Depois clique em Recarregar.",
+					"color": "#18D0E0",
+					"singleInstance": true,
+					"command": "python E:/Engaja-Central/_ferramentas/alternar-ia/alternar.py omniroute"
+				},
+				{
+					"name": "$(refresh) Recarregar",
+					"tooltip": "Recarrega a janela para valer a troca",
+					"useVsCodeApi": true,
+					"command": "workbench.action.reloadWindow"
+				},
+				{
+					"name": "$(question) Qual estou usando?",
+					"tooltip": "Mostra o modo atual",
+					"singleInstance": true,
+					"command": "python E:/Engaja-Central/_ferramentas/alternar-ia/alternar.py status"
+				}
+			]
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"seunlanlege.action-buttons"
+		]
+	}
+}

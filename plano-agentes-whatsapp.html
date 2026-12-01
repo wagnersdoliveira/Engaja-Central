@@ -1,0 +1,257 @@
+<title>Plano: Agentes de IA para WhatsApp</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --accent: #0ea5e9;
+  --accent-dark: #0284c7;
+  --surface: #f8fafc;
+  --border: #e2e8f0;
+  --ok: #16a34a;
+  --warn: #d97706;
+  --card: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --fg: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #38bdf8;
+    --accent-dark: #7dd3fc;
+    --surface: #111827;
+    --border: #1f2937;
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --card: #111827;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #38bdf8;
+  --accent-dark: #7dd3fc;
+  --surface: #111827;
+  --border: #1f2937;
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --card: #111827;
+  color-scheme: dark;
+}
+html, body {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding-block: 2rem max(16px, env(safe-area-inset-top, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3, .display {
+  font-family: "Space Grotesk", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.25;
+  text-wrap: balance;
+  margin-top: 0;
+}
+h1 { font-size: 2.25rem; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.75rem; }
+h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem; }
+p { margin: 0 0 1rem 0; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.small { font-size: 0.875rem; color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875rem; }
+
+.section { max-width: 720px; margin: 0 auto 3rem auto; }
+.section-header { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.section-number { font-family: "Space Grotesk", sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+
+.tag { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.8rem; font-weight: 600; color: var(--fg); margin-bottom: 1rem; }
+
+.grid { display: grid; gap: 1rem; }
+@media (min-width: 640px) { .grid-cols-2 { grid-template-columns: 1fr 1fr; } }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.card h3 { margin-top: 0; }
+
+.money { font-family: "Space Grotesk", sans-serif; font-size: 2rem; font-weight: 700; color: var(--accent); }
+.money-sub { font-size: 0.9rem; color: var(--muted); }
+
+ol, ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+li { margin-bottom: 0.5rem; }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.callout { border-left: 3px solid var(--accent); background: var(--surface); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+.callout p:last-child { margin-bottom: 0; }
+
+.script { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin: 1rem 0; }
+.script p { margin: 0.5rem 0; }
+.script .who { font-weight: 700; color: var(--accent-dark); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.week { border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem; }
+.week h3 { margin: 0 0 0.75rem 0; color: var(--accent-dark); }
+
+footer { border-top: 1px solid var(--border); padding-top: 2rem; color: var(--muted); font-size: 0.9rem; max-width: 720px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<main class="section">
+  <h1>Agentes de IA para WhatsApp</h1>
+  <p class="small">Plano de 30 dias para faturar R$ 30 mil até o Ano Novo — 10 implantações de R$ 3.000 cada.</p>
+
+  <div class="tag">Ticket: R$ 3.000 implantação + mensalidade de suporte</div>
+  <div class="tag">Meta: 10 clientes</div>
+  <div class="tag">Nicho sugerido: comércios locais de Campinas</div>
+
+  <div class="card">
+    <div style="display:flex; align-items:baseline; gap:0.5rem; flex-wrap:wrap; margin-bottom:1rem;">
+      <span class="money">R$ 30 mil</span>
+      <span class="money-sub">meta bruta até 31/12/2026</span>
+    </div>
+    <div style="display:flex; gap:1rem; align-items:flex-start;">
+      <div style="flex:1;">
+        <div style="font-size:2.5rem; font-weight:800; color:var(--fg); line-height:1;">10</div>
+        <div class="small">implantações</div>
+      </div>
+      <div style="flex:1;">
+        <div style="font-size:2.5rem; font-weight:800; color:var(--fg); line-height:1;">R$ 3.000</div>
+        <div class="small">cada implantação</div>
+      </div>
+      <div style="flex:1;">
+        <div style="font-size:2.5rem; font-weight:800; color:var(--fg); line-height:1;">30 dias</div>
+        <div class="small">prazo de execução</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <h2>O produto: o que você vende</h2>
+  </div>
+  <p>Um agente de IA que responde no WhatsApp da empresa 24 horas por dia, 7 dias por semana. Ele tira dúvidas de serviços e preços, qualifica o lead (nome, interesse, orçamento), agenda horários na agenda do Google e, quando o cliente quer falar com humano, transborda a conversa com um resumo do que já foi conversado.</p>
+  <p>Você não precisa programar. Monta com plataformas sem código + API oficial do WhatsApp + base de conhecimento da própria empresa (site, Instagram, cardápio, tabela de preços).</p>
+  <ul>
+    <li><strong>Implantação única: R$ 3.000</strong> — setup do agente, treinamento da base de conhecimento, fluxo de qualificação, conexão ao WhatsApp Business e agendamento.</li>
+    <li><strong>Mensalidade de suporte: a combinar (ex.: R$ 297 a R$ 497/mês)</strong> — ajuste de respostas, atualização de preços/serviços, relatório de conversas e atendimento humano de backup.</li>
+  </ul>
+
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <h2>Para quem vender (ICP)</h2>
+  </div>
+  <p>Empresas locais de Campinas e região que atendem pelo WhatsApp, perdem leads por demora para responder e não têm ninguém dedicado só a isso:</p>
+  <ul>
+    <li>Salões de beleza, barbearias e clínicas de estética</li>
+    <li>Imobiliárias e corretores de imóveis</li>
+    <li>Academias e estúdios de pilates</li>
+    <li>Restaurantes, hamburguerias e pizzarias</li>
+    <li>Clínicas médicas, odontológicas e veterinárias</li>
+  </ul>
+  <p class="small">Escolha <strong>um só nicho</strong> para começar. O piloto fica mais rápido e você usa o mesmo discurso para todos.</p>
+
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <h2>Cronograma de 30 dias</h2>
+  </div>
+
+  <div class="week">
+    <h3>Semana 1 — Piloto</h3>
+    <ul>
+      <li>Escolha o nicho e monte 1 agente piloto com base de conhecimento simples (serviços, preços, horário, agendamento).</li>
+      <li>Ofereça o piloto para 3 empresas locais com desconto ou custo apenas da implantação, em troca de depoimento e permissão de usar como case.</li>
+      <li>Grave uma tela mostrando o agente respondendo no WhatsApp. Esse vídeo é sua prova social.</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 2 — Case pronto</h3>
+    <ul>
+      <li>Feche o piloto, coleta depoimento do cliente e monte proposta comercial simples (implantação R$ 3.000 + mensalidade de suporte).</li>
+      <li>Crie um modelo de página de WhatsApp com o script de abordagem pronto.</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 3 — Prospecção ativa</h3>
+    <ul>
+      <li>Liste 30–50 empresas do nicho escolhido no Instagram/Google Maps de Campinas.</li>
+      <li>Envie mensagem direta (DM ou WhatsApp) para todas, usando os scripts abaixo.</li>
+      <li>Meta: pelo menos 5 reuniões agendadas.</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 4 — Fechamento</h3>
+    <ul>
+      <li>Faça reuniões presenciais ou por chamada de vídeo com os interessados.</li>
+      <li>Feche pelo menos 2–3 implantações pagas até 20/12/2026.</li>
+      <li>Com 3 fechados + o piloto, você já tem 4 casos. Continue no Janeiro com o restante.</li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <h2>Scripts de abordagem</h2>
+  </div>
+
+  <div class="script">
+    <div class="who">Primeiro contato — Instagram DM / WhatsApp</div>
+    <p>“Oi, [nome]. Vi que a [empresa] atende bastante pelo WhatsApp. Sou de Campinas e estou implantando agentes de IA que respondem automaticamente, qualificam leads e agendam horários — tudo dentro do WhatsApp da empresa. Já testou algo parecido? Posso te mandar um vídeo de 30 segundos mostrando como funciona.”</p>
+  </div>
+
+  <div class="script">
+    <div class="who">Seguimento (3 dias depois)</div>
+    <p>“Oi, [nome], tudo bem? Te mandei um vídeo semana passada sobre o agente de WhatsApp. Vi que a [empresa] costuma demorar horas para responder algumas mensagens — com o agente, o cliente recebe resposta imediata e você só entra quando ele já está pronto para fechar. Quer conversar 10 minutos?”</p>
+  </div>
+
+  <div class="script">
+    <div class="who">Fechamento — proposta</div>
+    <p>“Implantação única de R$ 3.000 + mensalidade de suporte de R$ [valor]. Inclui: setup do agente, treinamento com seus serviços e preços, conexão ao seu WhatsApp Business, fluxo de qualificação e agendamento. Depois de implantado, o atende enquanto você foca no atendimento presencial.”</p>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <h2>Stack técnico (sem programação pesada)</h2>
+  </div>
+  <table>
+    <thead><tr><th>Camada</th><th>Ferramenta sugerida</th><th>Para quê</th></tr></thead>
+    <tbody>
+      <tr><td>Mensageria</td><td>WhatsApp Business API (via provedor como ManyChat, Typebot, Wati ou similar)</td><td>Receber e enviar mensagens no WhatsApp</td></tr>
+      <tr><td>Inteligência</td><td>IA com base de conhecimento (RAG)</td><td>Ler preços, serviços e horários da empresa e responder naturalmente</td></tr>
+      <tr><td>Agendamento</td><td>Integração com Google Agenda</td><td>Marcar horários direto na agenda do cliente</td></tr>
+      <tr><td>Qualificação</td><td>Fluxo de perguntas no bot</td><td>Coletar nome, interesse e orçamento antes de passar para humano</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>O desafio não é a tecnologia.</strong> É a prospecção. Espere bater em 30–50 empresas para fechar 10. Comece com um piloto, transforme em case, e use esse case como prova para os próximos 9.
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">06</span>
+    <h2>Próximos passos (primeiros 7 dias)</h2>
+  </div>
+  <ol>
+    <li>Escolha o nicho (responda: qual nicho você quer atacar primeiro?).</li>
+    <li>Liste 10 empresas desse nicho em Campinas com WhatsApp visível.</li>
+    <li>Envie o script de primeiro contato para as 10.</li>
+    <li>Ofereça o piloto para as 3 que responderem com interesse.</li>
+  </ol>
+
+  <footer>
+    Fonte de preços: pesquisa de mercado Brasil 2026 (plataformas de agente WhatsApp e marketplaces de produtos digitais). Valores são referenciais — confirme com cada fornecedor antes de precificar.
+  </footer>
+</main>
+</body>
+</html>

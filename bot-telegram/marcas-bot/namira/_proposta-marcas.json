@@ -1,0 +1,33 @@
+{
+  "namira": {
+    "nome": "Na Mira de Campinas",
+    "handle": "@namiradecampinas",
+    "selo": "NA MIRA DE CAMPINAS",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#122052",
+        "titulo": "#FFFFFF",
+        "texto": "#E2E5E6",
+        "destaque": "#004AAD",
+        "detalhe": "#FFFFFF"
+      },
+      "claro": {
+        "fundo": "#F7F7F7",
+        "titulo": "#1800AD",
+        "texto": "#121A20",
+        "destaque": "#004AAD",
+        "detalhe": "#1800AD"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "Montserrat-Variable.ttf",
+    "fonte_titulo_peso": "ExtraBold",
+    "fonte_texto": "DMSans-Variable.ttf",
+    "fonte_video": "Poppins-Bold.ttf",
+    "elemento": "colchete",
+    "tom": "Perfil de notícias locais de Campinas e região. Linguagem direta, informativa e próxima, sem sensacionalismo. REGRA FIXA: toda notícia SEMPRE com fonte, link e data na legenda (e 'Fonte: X · DD/MM' no card quando couber); NUNCA boato, print sem origem ou informação sem fonte. Etiqueta 'Notícias' e CTA 'Leia a legenda' / 'siga nosso perfil e fique bem informado'. Fotos reais de Campinas; foto ilustrativa ou vídeo de IA deve ser identificado. Não recriar o logotipo (fonte typewriter): usar a imagem do selo.",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/namira/logo/namira-selo-vertical-fundo-claro.jpg",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/namira/logo/namira-selo-vertical-fundo-claro.jpg"
+  }
+}

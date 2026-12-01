@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9 Conselhos Cristãos — Carrossel</title>
+    <style>
+        :root {
+            --bg-dark: #0B132B;
+            --card-bg: #1C2541;
+            --accent: #E0A96D;
+            --accent-pink: #FF6B6B;
+            --text-main: #FFFFFF;
+            --text-muted: #8D99AE;
+            --font-family: 'Poppins', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: #050B14;
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 32px 16px;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 32px;
+            max-width: 600px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .carousel-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #1C2541 0%, #0B132B 100%);
+            border: 2px solid rgba(224, 169, 109, 0.2);
+            border-radius: 24px;
+            width: 1080px;
+            height: 1350px;
+            transform: scale(0.35);
+            transform-origin: top center;
+            margin-bottom: -840px;
+            padding: 80px 70px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #E0A96D, #FF6B6B);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .eyebrow {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .card-number {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-muted);
+            background: rgba(255,255,255,0.05);
+            padding: 8px 20px;
+            border-radius: 50px;
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            margin: auto 0;
+        }
+
+        .title {
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: #FFFFFF;
+        }
+
+        .title span {
+            color: var(--accent);
+        }
+
+        .verse-box {
+            background: rgba(224, 169, 109, 0.08);
+            border-left: 6px solid var(--accent);
+            padding: 24px 32px;
+            border-radius: 0 16px 16px 0;
+            font-style: italic;
+            font-size: 32px;
+            line-height: 1.4;
+            color: #E2E8F0;
+        }
+
+        .description {
+            font-size: 34px;
+            line-height: 1.5;
+            color: #CBD5E1;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px solid rgba(255,255,255,0.1);
+            padding-top: 32px;
+        }
+
+        .brand {
+            font-size: 26px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+        }
+
+        .cta {
+            font-size: 26px;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .instructions {
+            margin-top: 40px;
+            background: #111E38;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #1E293B;
+            text-align: center;
+            max-width: 500px;
+            font-size: 13px;
+            color: #94A3B8;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>9 Conselhos Cristãos para o Futuro</h1>
+        <p>Prévia interativa do carrossel no formato 1080x1350px (Instagram).</p>
+    </header>
+
+    <div class="carousel-container">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">SEU FUTURO</span>
+                <span class="card-number">01/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">9 Conselhos Cristãos para <span>Transformar</span> seu Futuro</h2>
+                <div class="verse-box">"Confie no Senhor de todo o teu coração..." — Provérbios 3:5</div>
+                <p class="description">Deslize para o lado e descubra princípios inegociáveis baseados na Palavra de Deus para mudar a sua trajetória hoje. 📖✨</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Arraste para o lado 👉</span>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 01</span>
+                <span class="card-number">02/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Invista na sua vida com <span>Deus</span></h2>
+                <div class="verse-box">"Buscai primeiro o Reino de Deus e a sua justiça..." — Mateus 6:33</div>
+                <p class="description">O sucesso sem Deus é vazio. Coloque o Criador no centro das suas decisões diárias; o restante Ele acrescenta.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 02</span>
+                <span class="card-number">03/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Vigie as suas <span>palavras</span></h2>
+                <div class="verse-box">"A morte e a vida estão no poder da língua..." — Provérbios 18:21</div>
+                <p class="description">Suas palavras criam a sua realidade. Pare de profetizar derrota e comece a declarar a Palavra de Deus sobre seu futuro.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 03</span>
+                <span class="card-number">04/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Escolha bem com quem você <span>caminha</span></h2>
+                <div class="verse-box">"Aquele que anda com os sábios será sábio..." — Provérbios 13:20</div>
+                <p class="description">O ambiente ao seu redor molda o seu destino. Esteje próximo de quem puxa sua fé para cima e compartilha valores eternos.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 04</span>
+                <span class="card-number">05/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Honre seus <span>pais</span> e origens</h2>
+                <div class="verse-box">"Honra a teu pai e a tua mãe..." — Êxodo 20:12</div>
+                <p class="description">A honra é a semente de uma vida próspera. Honrar sua história destrava o favor de Deus sobre as próximas gerações.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 05</span>
+                <span class="card-number">06/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Seja fiel nas <span>pequenas coisas</span></h2>
+                <div class="verse-box">"Quem é fiel no pouco, também é fiel no muito..." — Lucas 16:10</div>
+                <p class="description">Grandes futuros nascem da consistência no oculto. Faça com excelência o que está em suas mãos hoje.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 06</span>
+                <span class="card-number">07/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Entregue a ansiedade e <span>descanse</span></h2>
+                <div class="verse-box">"Não estejais inquietos por coisa alguma..." — Filipenses 4:6</div>
+                <p class="description">O controle que você tenta segurar à força rouba sua paz. Faça sua parte com dedicação e descanse em Deus.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">PRINCÍPIO 07</span>
+                <span class="card-number">08/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Faça do trabalho uma <span>oferta</span></h2>
+                <div class="verse-box">"Tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor..." — Colossenses 3:23</div>
+                <p class="description">Quando você executa suas tarefas com honestidade e dedicação, seu trabalho se torna um ato de adoração.</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Salva este post 💾</span>
+            </div>
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="eyebrow">CONCLUSÃO</span>
+                <span class="card-number">09/09</span>
+            </div>
+            <div class="card-body">
+                <h2 class="title">Construa um legado para a <span>eternidade</span></h2>
+                <div class="verse-box">"Ajuntai tesouros no céu..." — Mateus 6:20</div>
+                <p class="description">O que importa não é o que você acumula, mas as vidas que você alcança e o amor que você deixa. Compartilhe este carrossel! 🔄</p>
+            </div>
+            <div class="card-footer">
+                <span class="brand">@engajaempresas</span>
+                <span class="cta">Mande DIAGNÓSTICO</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="instructions">
+        💡 <strong>Dica:</strong> Para visualizar em tamanho real ou exportar os PNGs no VS Code, clique com o botão direito no arquivo <code>_docs/carrossel-conselhos.html</code> no Explorer e selecione <strong>Open to the Side</strong>.
+    </div>
+
+</body>
+</html>

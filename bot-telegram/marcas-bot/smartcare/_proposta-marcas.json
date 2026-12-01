@@ -1,0 +1,38 @@
+{
+  "nome": "Smart Care Campinas",
+  "handle": "@smartcare.campinas",
+  "selo": "SMART CARE",
+  "provisorio": true,
+  "estilos": {
+    "escuro": {
+      "fundo": "#0D1A2C",
+      "titulo": "#FFFFFF",
+      "texto": "#D0D9E7",
+      "destaque": "#18D0E0",
+      "detalhe": "#3BB8A6"
+    },
+    "claro": {
+      "fundo": "#F5F5F5",
+      "titulo": "#122B4E",
+      "texto": "#334155",
+      "destaque": "#04B1A5",
+      "detalhe": "#122B4E"
+    }
+  },
+  "estilo_padrao": "escuro",
+  "fonte_titulo": "Poppins-Bold.ttf",
+  "fonte_titulo_peso": "Bold",
+  "fonte_texto": "Poppins-Regular.ttf",
+  "fonte_video": "Poppins-Bold.ttf",
+  "elemento": "barra",
+  "tom": "Assistência técnica de computadores, notebooks e Mac (Windows, macOS, Linux) em Campinas e região: suporte remoto e diagnóstico, formatação, otimização, softwares, segurança/vírus e backup, com atendimento presencial/em domicílio quando necessário. Público: pessoas físicas, autônomos e pequenas empresas sem TI. Tom profissional, direto, didático e humano: gancho de situação real, lista curta de causas/passos, ressalva honesta ('a viabilidade depende de avaliação'), CTA para chamar no WhatsApp e explicar o problema. Poucos emojis (📲). Nunca falar de celular/tablet, nunca usar 'condomínio', nunca inventar preço, prazo, garantia ou estatística. Assinatura: 'Smart Care — Seu computador em boas mãos!' + 8–10 hashtags locais (#InformaticaCampinas #SuporteTecnicoCampinas #Campinas #SmartCare).",
+  "logo_claro": "logo/smartcare-logo-colorido.png",
+  "logo_escuro": "logo/smartcare-logo-branco.png",
+  "contato": {
+    "whatsapp": "(19) 98182-1478",
+    "whatsapp_link": "https://wa.me/5519981821478",
+    "instagram": "@smartcare.campinas",
+    "regiao": "Campinas e região",
+    "obs": "Confirmado pelo Wagner em 22/10/2026: o WhatsApp da Smart Care e (19) 98182-1478. Nao usar (19) 99794-1418 (numero pessoal) nem (19) 98418-8551 (desatualizado)."
+  }
+}

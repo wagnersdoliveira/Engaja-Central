@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCare — Suporte Inteligente e Monitoramento de TI</title>
+    <meta name="description" content="SmartCare — Monitoramento, automação e suporte inteligente de TI para empresas e pessoas. Plataforma SmartCare.">
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: #050a18;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* ── Layout ── */
+        .login-layout {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ── Lado esquerdo: conteúdo comercial ── */
+        .login-hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 3rem 4rem;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, #050a18 0%, #0c1a2e 30%, #111827 60%, #0f172a 100%);
+        }
+
+        /* Background decorativo */
+        .login-hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(59,130,246,.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .login-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -15%;
+            right: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(139,92,246,.06) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 580px;
+        }
+
+        .hero-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .hero-logo img {
+            height: 48px;
+            width: auto;
+            border-radius: 10px;
+        }
+        .hero-logo-text {
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: -.02em;
+        }
+        .hero-logo-text span {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -.03em;
+            margin-bottom: 1rem;
+        }
+        .hero-title .accent {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.05rem;
+            color: #94a3b8;
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+        }
+
+        /* Benefícios */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: .75rem;
+            padding: .9rem 1rem;
+            background: rgba(255,255,255,.02);
+            border: 1px solid rgba(255,255,255,.05);
+            border-radius: 12px;
+            transition: all .3s;
+        }
+        .benefit-item:hover {
+            background: rgba(255,255,255,.04);
+            border-color: rgba(59,130,246,.2);
+            transform: translateY(-1px);
+        }
+
+        .benefit-icon {
+            width: 36px; height: 36px; flex-shrink: 0;
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: .9rem;
+        }
+        .benefit-text h6 {
+            font-size: .78rem;
+            font-weight: 700;
+            color: #e2e8f0;
+            margin-bottom: .15rem;
+        }
+        .benefit-text p {
+            font-size: .7rem;
+            color: #64748b;
+            line-height: 1.4;
+        }
+
+        /* Badges de confiança */
+        .trust-badges {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,.05);
+        }
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: .4rem;
+            font-size: .72rem;
+            color: #64748b;
+        }
+        .trust-badge i { color: #10b981; font-size: .85rem; }
+
+        /* ── Lado direito: formulário ── */
+        .login-form-side {
+            width: 480px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            background: #0a0f1a;
+            border-left: 1px solid rgba(255,255,255,.04);
+        }
+
+        .login-form-wrap {
+            width: 100%;
+            max-width: 380px;
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .form-header-icon {
+            width: 52px; height: 52px;
+            background: linear-gradient(135deg, #3b82f6, #6366f1);
+            border-radius: 14px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; color: #fff;
+            margin: 0 auto 1.2rem;
+            box-shadow: 0 4px 20px rgba(59,130,246,.3);
+        }
+        .form-header h2 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #e2e8f0;
+            margin-bottom: .3rem;
+        }
+        .form-header p {
+            font-size: .82rem;
+            color: #64748b;
+        }
+
+        /* Alertas */
+        .alert-error {
+            background: rgba(239,68,68,.08);
+            border: 1px solid rgba(239,68,68,.2);
+            border-radius: 12px;
+            color: #fca5a5;
+            padding: .75rem 1rem;
+            font-size: .82rem;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: .5rem;
+        }
+        .alert-warning {
+            background: rgba(245,158,11,.08);
+            border: 1px solid rgba(245,158,11,.2);
+            border-radius: 12px;
+            color: #fcd34d;
+            padding: .75rem 1rem;
+            font-size: .82rem;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: .5rem;
+        }
+
+        /* Form fields */
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        .form-label {
+            display: block;
+            font-size: .72rem;
+            font-weight: 700;
+            color: #64748b;
+            margin-bottom: .5rem;
+            text-transform: uppercase;
+            letter-spacing: .06em;
+        }
+        .input-wrap {
+            position: relative;
+        }
+        .input-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #475569;
+            font-size: .95rem;
+            pointer-events: none;
+            transition: color .2s;
+        }
+        .form-input {
+            width: 100%;
+            padding: .8rem 1rem .8rem 2.7rem;
+            background: #0d1117;
+            border: 1.5px solid #1f2937;
+            border-radius: 12px;
+            font-size: .9rem;
+            color: #e2e8f0;
+            outline: none;
+            transition: all .25s;
+            font-family: 'Inter', sans-serif;
+        }
+        .form-input::placeholder { color: #374151; }
+        .form-input:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59,130,246,.12);
+        }
+        .form-input:focus + .input-icon,
+        .form-input:focus ~ .input-icon { color: #3b82f6; }
+
+        /* Password visibility toggle */
+        .password-toggle {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #475569;
+            cursor: pointer;
+            z-index: 10;
+            padding: .2rem;
+            transition: color .2s;
+        }
+        .password-toggle:hover { color: #e2e8f0; }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: -0.5rem 0 1.5rem;
+        }
+        .forgot-password-link {
+            font-size: .75rem;
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color .2s;
+        }
+        .forgot-password-link:hover { color: #60a5fa; text-decoration: underline; }
+
+        .btn-login {
+            width: 100%;
+            padding: .85rem;
+            background: linear-gradient(135deg, #3b82f6, #6366f1);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: .92rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all .25s;
+            box-shadow: 0 4px 16px rgba(59,130,246,.3);
+            font-family: 'Inter', sans-serif;
+            letter-spacing: -.01em;
+        }
+        .btn-login:hover {
+            box-shadow: 0 6px 24px rgba(59,130,246,.4);
+            transform: translateY(-1px);
+        }
+        .btn-login:active { transform: scale(.98); }
+
+        /* Primeiro acesso */
+        .first-access {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        .first-access-link {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            padding: .7rem 1.2rem;
+            background: rgba(16,185,129,.06);
+            border: 1px solid rgba(16,185,129,.15);
+            border-radius: 10px;
+            color: #10b981;
+            font-size: .78rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all .25s;
+        }
+        .first-access-link:hover {
+            background: rgba(16,185,129,.12);
+            border-color: rgba(16,185,129,.3);
+            color: #34d399;
+        }
+
+        .login-footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: .68rem;
+            color: #374151;
+        }
+
+        /* ── Responsivo ── */
+        @media (max-width: 1024px) {
+            .login-layout { flex-direction: column; }
+            .login-hero { padding: 2rem 1.5rem; }
+            .login-form-side {
+                width: 100%;
+                border-left: none;
+                border-top: 1px solid rgba(255,255,255,.04);
+                padding: 2rem 1.5rem;
+            }
+            .benefits-grid { grid-template-columns: 1fr; }
+            .hero-title { font-size: 1.8rem; }
+            .hero-subtitle { font-size: .92rem; }
+            .trust-badges { flex-wrap: wrap; gap: 1rem; }
+        }
+
+        @media (max-width: 480px) {
+            .login-hero { padding: 1.5rem 1.2rem; }
+            .hero-logo { margin-bottom: 1.5rem; }
+            .hero-title { font-size: 1.5rem; }
+            .hero-subtitle { font-size: .85rem; margin-bottom: 1.5rem; }
+            .benefit-item { padding: .7rem .8rem; }
+        }
+
+        /* ── Animações de entrada ── */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-content > * { animation: fadeInUp .6s ease-out both; }
+        .hero-content > :nth-child(1) { animation-delay: .1s; }
+        .hero-content > :nth-child(2) { animation-delay: .2s; }
+        .hero-content > :nth-child(3) { animation-delay: .3s; }
+        .hero-content > :nth-child(4) { animation-delay: .4s; }
+        .hero-content > :nth-child(5) { animation-delay: .5s; }
+        .login-form-wrap { animation: fadeInUp .6s ease-out .3s both; }
+
+        /* Glow sutil no background */
+        .glow-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            pointer-events: none;
+            opacity: .6;
+        }
+        .glow-1 { width:300px; height:300px; top:10%; left:20%; background:rgba(59,130,246,.06); }
+        .glow-2 { width:250px; height:250px; bottom:20%; right:30%; background:rgba(139,92,246,.05); }
+    </style>
+</head>
+<body>
+    <div class="login-layout">
+        <!-- ═══ LADO ESQUERDO: Apresentação comercial ═══ -->
+        <div class="login-hero">
+            <div class="glow-orb glow-1"></div>
+            <div class="glow-orb glow-2"></div>
+
+            <div class="hero-content">
+                <!-- Logo -->
+                <div class="hero-logo">
+                    <img src="/assets/img/tdc_logo_clean.png" alt="SmartCare" onerror="this.style.display='none'">
+                    <div class="hero-logo-text"><span>SmartCare</span></div>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="hero-title">
+                    Suporte inteligente e<br><span class="accent">Monitoramento de TI rápido</span><br>para você ou sua empresa
+                </h1>
+
+                <!-- Subtítulo -->
+                <p class="hero-subtitle">
+                    Gerencie chamados, resolva problemas em segundos com autoatendimento, ganhe tempo e tenha visibilidade total do suporte da sua empresa — tudo em um painel moderno, seguro e sempre disponível.
+                </p>
+
+                <!-- Benefícios -->
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon" style="background:rgba(59,130,246,.1);color:#3b82f6;">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h6>Chamados Simplificados</h6>
+                            <p>Abra e acompanhe chamados com facilidade, receba atualizações em tempo real.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon" style="background:rgba(16,185,129,.1);color:#10b981;">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h6>Autoatendimento</h6>
+                            <p>Resolva problemas comuns em segundos antes mesmo de abrir chamado.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon" style="background:rgba(139,92,246,.1);color:#8b5cf6;">
+                            <i class="bi bi-robot"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h6>IA de Suporte</h6>
+                            <p>Inteligência artificial analisa e classifica seus chamados automaticamente.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon" style="background:rgba(245,158,11,.1);color:#f59e0b;">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h6>Seguro e Confiável</h6>
+                            <p>Dados protegidos com criptografia, autenticação segura e auditoria.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges de confiança -->
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="bi bi-patch-check-fill"></i>
+                        <span>Criptografia SSL</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="bi bi-patch-check-fill"></i>
+                        <span>Suporte 24/7</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="bi bi-patch-check-fill"></i>
+                        <span>99.9% Uptime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ LADO DIREITO: Formulário de login ═══ -->
+        <div class="login-form-side">
+            <div class="login-form-wrap">
+                <div class="form-header">
+                    <div class="form-header-icon">
+                        <i class="bi bi-person-circle"></i>
+                    </div>
+                    <h2>Acessar o SmartCare</h2>
+                    <p>Entre com suas credenciais para continuar</p>
+                </div>
+
+                
+                <form method="POST" action="/login" autocomplete="on">
+                    <div class="form-group">
+                        <label class="form-label" for="login-email">E-mail</label>
+                        <div class="input-wrap">
+                            <input
+                                type="email"
+                                id="login-email"
+                                name="email"
+                                class="form-input"
+                                placeholder="seu@email.com"
+                                value=""
+                                required
+                                autofocus
+                            >
+                            <i class="bi bi-envelope input-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="login-senha">Senha</label>
+                        <div class="input-wrap">
+                            <input
+                                type="password"
+                                id="login-senha"
+                                name="senha"
+                                class="form-input"
+                                placeholder="••••••••"
+                                required
+                            >
+                            <i class="bi bi-lock input-icon"></i>
+                            <i class="bi bi-eye password-toggle" id="toggleSenha" onclick="togglePasswordVisibility()"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <div class="d-flex align-items-center gap-2">
+                            <input type="checkbox" id="confiar_dispositivo" name="confiar_dispositivo" style="width:14px;height:14px;accent-color:#3b82f6;cursor:pointer">
+                            <label for="confiar_dispositivo" style="font-size:.72rem;color:#64748b;cursor:pointer;font-weight:600">Confiar neste dispositivo (10 dias)</label>
+                        </div>
+                        <a href="/esqueci-minha-senha" class="forgot-password-link">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">
+                        Entrar no SmartCare
+                    </button>
+                </form>
+
+                <!-- Primeiro acesso -->
+                <div class="first-access">
+                    <a href="/primeiro-acesso" class="first-access-link">
+                        <i class="bi bi-person-plus"></i>
+                        Primeiro acesso? Clique aqui
+                    </a>
+                </div>
+
+                <div class="login-footer">
+                    <div style="display:flex;flex-direction:column;align-items:center;gap:.6rem;margin-bottom:.8rem">
+                        <div style="display:flex;align-items:center;gap:.5rem">
+                            <img src="/assets/img/pagbank-logo-white.svg" alt="PagBank" style="height:20px;width:auto;opacity:.8">
+                            <span style="font-size:.55rem;color:#374151">•</span>
+                            <span style="font-size:.58rem;color:#475569">Pagamentos processados com segurança</span>
+                        </div>
+                        <a href="https://pagbank.com.br" target="_blank" rel="noopener" style="display:block;opacity:.7;transition:opacity .3s;border-radius:6px;overflow:hidden" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.7'">
+                            <img src="//assets.pagseguro.com.br/ps-integration-assets/banners/pagamento/todos_animado_550_50.gif" alt="Meios de pagamento aceitos" title="PIX, Cartão de Crédito, Boleto e muito mais" style="height:28px;width:auto">
+                        </a>
+                    </div>
+                    <p>SmartCare &copy; 2026 &mdash; Thiago Del Caro Soluções em Informática</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function togglePasswordVisibility() {
+            const senhaInput = document.getElementById('login-senha');
+            const toggleIcon = document.getElementById('toggleSenha');
+            
+            if (senhaInput.type === 'password') {
+                senhaInput.type = 'text';
+                toggleIcon.classList.remove('bi-eye');
+                toggleIcon.classList.add('bi-eye-slash');
+            } else {
+                senhaInput.type = 'password';
+                toggleIcon.classList.remove('bi-eye-slash');
+                toggleIcon.classList.add('bi-eye');
+            }
+        }
+    </script>
+<script>
+window.APP_CSRF_TOKEN = '05a317178f2a0b9d5f7ff6b9868ee785e9be83f0283a67db8d2fdc864afd26fa';
+(function(){
+    function applyCsrf(root){
+        var forms = (root || document).querySelectorAll('form[method="post"], form[method="POST"]');
+        forms.forEach(function(form){
+            if (form.querySelector('input[name="csrf_token"]')) return;
+            var input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = 'csrf_token';
+            input.value = window.APP_CSRF_TOKEN || '';
+            form.appendChild(input);
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function(){ applyCsrf(document); });
+    } else {
+        applyCsrf(document);
+    }
+})();
+</script></body>
+</html>

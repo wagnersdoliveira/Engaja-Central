@@ -1,0 +1,9 @@
+{
+    "conta": "wagnervocal41@gmail.com",
+    "whatsapp_alerta": "+55 (99) 99999-9999",
+    "regras": {
+        "ROAS_minimo": 2.0,
+        "custo_maximo_por_lead": 15.0,
+        "acao_automatico": "pausar_ou_escalar"
+    }
+}

@@ -1,0 +1,1 @@
+﻿# Escreva aqui o caminho da arte (uma por linha) para abrir no VS Code do Mac.

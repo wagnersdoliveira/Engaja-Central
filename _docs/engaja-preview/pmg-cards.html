@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria PMG - Cards Recentes</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --accent-color: #38bdf8;
+            --border-color: #334155;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 24px;
+        }
+        h1 {
+            text-align: center;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+        }
+        p.subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 32px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .card h3 {
+            font-size: 1rem;
+            margin: 0 0 12px 0;
+            word-break: break-all;
+            color: #e2e8f0;
+        }
+        .preview-box {
+            background-color: #090d16;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galeria PMG — Cards Disponíveis</h1>
+    <p class="subtitle">Lista dos materiais recentes localizados na pasta da PMG para conferência</p>
+
+    <div class="grid" id="card-grid">
+        <div class="card">
+            <h3>VS_G_flexo_tabela_nutricional_4K.png</h3>
+            <div class="preview-box">Card Tabela Nutricional Flexo (4K)</div>
+        </div>
+        <div class="card">
+            <h3>PMG_identidade_propria_direcoes.png</h3>
+            <div class="preview-box">Card Identidade Própria PMG</div>
+        </div>
+        <div class="card">
+            <h3>VOCESABIA_REAL_A_flexo_o-que-e-cliche.png</h3>
+            <div class="preview-box">Card Você Sabia? O que é clichê?</div>
+        </div>
+        <div class="card">
+            <h3>VS_J_flexo_codbarras_opcao_saborenutricao_4K.png</h3>
+            <div class="preview-box">Card Código de Barras (Sabor & Nutrição)</div>
+        </div>
+        <div class="card">
+            <h3>BF1_narrow_planejamento-sazonal_v2.png</h3>
+            <div class="preview-box">Card Planejamento Sazonal Narrow (v2)</div>
+        </div>
+        <div class="card">
+            <h3>OPCAO1_glossario.png</h3>
+            <div class="preview-box">Card Glossário Técnico</div>
+        </div>
+    </div>
+</body>
+</html>

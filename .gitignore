@@ -1,0 +1,104 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Ambientes virtuais =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Segredos e credenciais =====
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+_client_secret*
+
+# ===== Bancos e dados locais =====
+storage.sqlite
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+
+# ===== Arquivos grandes / temporarios =====
+*.zip
+*.7z
+*.rar
+*.log
+*.tmp
+~$*
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Editores =====
+.idea/
+*.swp
+node_modules
+
+# Fabrica de Cards
+_ferramentas/fabrica-cards/bot-token.txt
+_ferramentas/fabrica-cards/entrada/
+_ferramentas/fabrica-cards/tessdata/
+_ferramentas/fabrica-cards/fabrica.log
+
+# ===== Brave automacao (perfil fica fora do repo, em %LOCALAPPDATA%) =====
+.playwright-mcp/
+
+# ===== Pesados e pessoais (26/11) =====
+.git-antigo/
+_ferramentas/
+_repos/
+_browser_profile/
+_backups/
+_arquivado/
+_tmp/
+frames_video/
+media/
+saida-midia/
+producao/
+OpenBot/
+OmniRoute/
+marcas/
+*.mp4
+*.mov
+*.exe
+*.psd
+*.safetensors
+*.pt
+*.asar
+*.wav
+.mcp.json
+
+# ===== Segredos e dados pessoais (26/11) =====
+_config/
+memory/
+central/dados/
+.claude/settings.local.json
+.vscode/mcp.json
+scripts/canva/
+GESTAO-CENTRAL/Memorias-Claude/
+bot-telegram/marcas-bot/PMG/
+entrada/
+
+# ===== Repositorios dentro de repositorio =====
+Fashion Store vitrine/
+Sistemas-Dev5/
+pmg-flexo-site/
+ferramentas-inovadoras/_repos_clonados/
+ferramentas-inovadoras/opencut/

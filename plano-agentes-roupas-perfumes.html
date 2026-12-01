@@ -1,0 +1,309 @@
+<title>Agentes WhatsApp — Lojas de Roupas e Perfumes (Campinas)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --accent: #0ea5e9;
+  --accent-dark: #0284c7;
+  --surface: #f8fafc;
+  --border: #e2e8f0;
+  --ok: #16a34a;
+  --warn: #d97706;
+  --card: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --fg: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #38bdf8;
+    --accent-dark: #7dd3fc;
+    --surface: #111827;
+    --border: #1f2937;
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --card: #111827;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #38bdf8;
+  --accent-dark: #7dd3fc;
+  --surface: #111827;
+  --border: #1f2937;
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --card: #111827;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding-block: 2rem max(16px, env(safe-area-inset-top, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; line-height: 1.25; text-wrap: balance; margin-top: 0; }
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.75rem; }
+h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem; }
+p { margin: 0 0 1rem 0; }
+.small { font-size: 0.875rem; color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875rem; }
+.section { max-width: 720px; margin: 0 auto 3rem auto; }
+.tag { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.8rem; font-weight: 600; color: var(--fg); margin-bottom: 1rem; }
+.money { font-family: "Space Grotesk", sans-serif; font-size: 2rem; font-weight: 700; color: var(--accent); }
+.grid { display: grid; gap: 1rem; }
+@media (min-width: 640px) { .grid-cols-3 { grid-template-columns: repeat(3, 1fr); } }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.card h3 { margin-top: 0; }
+ol, ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+li { margin-bottom: 0.5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.script { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin: 1rem 0; }
+.script p { margin: 0.5rem 0; }
+.script .who { font-weight: 700; color: var(--accent-dark); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.week { border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem; }
+.week h3 { margin: 0 0 0.75rem 0; color: var(--accent-dark); }
+.flow { border: 1px solid var(--border); border-radius: 10px; padding: 1rem; margin: 1rem 0; background: var(--surface); }
+.flow .step { margin-bottom: 0.75rem; padding-left: 1.2rem; position: relative; }
+.flow .step::before { content: attr(data-num); position: absolute; left: 0; top: 0.1rem; font-weight: 800; color: var(--accent); }
+.callout { border-left: 3px solid var(--accent); background: var(--surface); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+.callout p:last-child { margin-bottom: 0; }
+.kb { border: 1px solid var(--border); border-radius: 10px; padding: 1rem; background: var(--surface); }
+.kb h4 { margin: 0 0 0.5rem 0; font-size: 0.9rem; color: var(--accent-dark); }
+.kb ul { margin: 0; }
+footer { border-top: 1px solid var(--border); padding-top: 2rem; color: var(--muted); font-size: 0.9rem; max-width: 720px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<main class="section">
+  <h1>Agentes de WhatsApp — Lojas de Roupas e Perfumes</h1>
+  <p class="small">Plano de 30 dias · Nicho: comércio de moda e perfumaria em Campinas · Meta: 10 implantações de R$ 3.000</p>
+
+  <div class="tag">Ticket: R$ 3.000 implantação + mensalidade de suporte</div>
+  <div class="tag">Meta: 10 lojas</div>
+  <div class="tag">Região: Campinas e entorno</div>
+
+  <div style="display:flex; gap:1rem; align-items:flex-start; margin-bottom:2rem;">
+    <div style="flex:1;">
+      <div class="money">R$ 30 mil</div>
+      <div class="small">meta bruta até 31/12/2026</div>
+    </div>
+    <div style="flex:1;">
+      <div class="money">10</div>
+      <div class="small">implantações</div>
+    </div>
+    <div style="flex:1;">
+      <div class="money">R$ 3.000</div>
+      <div class="small">cada loja</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Por que esse nicho funciona</h2>
+    <ul>
+      <li>Vende muito pelo WhatsApp: cliente manda foto do look, pergunta preço, tamanho, frete.</li>
+      <li>Perfume depende de descrição olfativa (família olfativa, fixação, ocasião) — o agente responde isso 24h.</li>
+      <li>Alta rotatividade de coleção: preços mudam, o agente precisa ser atualizado com frequência (justifica a mensalidade).</li>
+      <li>Muitas lojas são pequenas e não têm funcionário só para responder mensagens.</li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <h2>Onde encontrar as 10 lojas em Campinas</h2>
+  </div>
+  <p>Não invente nomes nem contatos. Busque por esses canais e anote só as que têm WhatsApp visível:</p>
+  <ul>
+    <li><strong>Instagram:</strong> busque hashtags como #campinas, #lojaroupascampinas, #perfumariacampinas, #modacampinas, #butiquecampinas. Olhe os marcados e seguidores de lojas maiores da região.</li>
+    <li><strong>Google Maps:</strong> "loja de roupas Campinas", "perfumaria Campinas", "butique Campinas", "confecção Campinas". Filtre pelas que têm site ou WhatsApp no perfil.</li>
+    <li><strong>WhatsApp Business:</strong> procure pelo próprio WhatsApp usando a busca de negócios próximos.</li>
+  </ul>
+  <p class="small">Meta da semana 1: lista com 10 lojas, nome do dono/responsável e número do WhatsApp.</p>
+
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <h2>Scripts de abordagem (roupas e perfumes)</h2>
+  </div>
+
+  <div class="script">
+    <div class="who">Primeiro contato — Instagram DM / WhatsApp</div>
+    <p>“Oi, [nome]. Vi a [loja] no Instagram e vi que vocês atendem bastante pelo WhatsApp. Sou de Campinas e implanto agentes de IA que respondem automaticamente, mostram preços e tamanhos, sugerem perfume pelo gosto do cliente e agendam visita na loja — tudo pelo WhatsApp. Já usou algo assim? Posso te mandar um vídeo de 30 segundos.”</p>
+  </div>
+
+  <div class="script">
+    <div class="who">Seguimento (3 dias depois)</div>
+    <p>“Oi, [nome], tudo bem? Vi que a [loja] lança coleção nova com frequência. Com o agente, o cliente pergunta no WhatsApp e recebe resposta imediata sobre preço, tamanho e disponibilidade, enquanto você foca no atendimento presencial. Quer ver como funciona?”</p>
+  </div>
+
+  <div class="script">
+    <div class="who">Fechamento — proposta</div>
+    <p>“Implantação única de R$ 3.000 + mensalidade de suporte de R$ [valor]. Inclui: setup do agente, treinamento com seu catálogo de roupas e perfumes, conexão ao WhatsApp Business, fluxo de qualificação (tamanho, estilo, ocasião) e agendamento de visita ou entrega.”</p>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <h2>Estrutura do piloto — o que o agente precisa saber da loja</h2>
+  </div>
+  <p>Monte uma base de conhecimento simples (pode ser documento de texto ou planilha) com esses itens:</p>
+
+  <div class="kb">
+    <h4>Roupas</h4>
+    <ul>
+      <li>Categorias: feminino, masculino, infantil, plus size, academia, festa.</li>
+      <li>Faixas de preço por categoria (ex: camisetas de R$ 49 a R$ 129; vestidos de R$ 159 a R$ 349).</li>
+      <li>Tamanhos disponíveis por peça (PP, P, M, G, GG ou numeração 36 a 46).</li>
+      <li>Tecidos e composição (algodão, poliéster, viscose, etc.).</li>
+      <li>Política de troca e devolução (prazo, condições, com ou sem etiqueta).</li>
+      <li>Frete e entrega (regiões de Campinas, valor do frete, grátis acima de X, prazo de entrega).</li>
+      <li>Formas de pagamento (Pix, cartão, boleto, parcelamento).</li>
+      <li>Horário de funcionamento e endereço da loja física.</li>
+    </ul>
+  </div>
+
+  <div class="kb">
+    <h4>Perfumes</h4>
+    <ul>
+      <li>Famílias olfativas (floral, amadeirado, cítrico, oriental, fougére).</li>
+      <li>Notas de saída, corpo e fundo dos principais produtos.</li>
+      <li>Fixação (baixa, média, alta) e projeção.</li>
+      <li>Ocasião de uso (dia, noite, trabalho, festa, verão, inverno).</li>
+      <li>Tamanhos disponíveis (30ml, 50ml, 100ml) e preços.</li>
+      <li>Marcas trabalhadas e importados vs nacionais.</li>
+      <li>Dicas de como aplicar e conservar.</li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <h2>Fluxo de conversa do agente</h2>
+  </div>
+
+  <div class="flow">
+    <div class="step" data-num="1"><strong>Saudação e captura:</strong> “Oi! Seja bem-vindo(a) à [loja]. Em que posso ajudar hoje? Roupas, perfumes ou ambos?”</div>
+    <div class="step" data-num="2"><strong>Se roupas:</strong> “Qual categoria? Feminino, masculino, infantil ou festa? E o tamanho que você costuma usar?”</div>
+    <div class="step" data-num="3"><strong>Se perfumes:</strong> “Você gosta de cheiros mais doces, frescos, amadeirados ou cítricos? É para usar de dia ou à noite?”</div>
+    <div class="step" data-num="4"><strong>Recomendação:</strong> o agente sugere 2 a 3 produtos com preço, tamanho/disponibilidade e link da loja online ou WhatsApp para fechar.</div>
+    <div class="step" data-num="5"><strong>Agendamento:</strong> “Quer passar na loja para experimentar? Te agendo um horário.” → integra com Google Agenda da loja.</div>
+    <div class="step" data-num="6"><strong>Qualificação:</strong> coleta nome, telefone e interesse para o dono da loja entrar em contato.</div>
+    <div class="step" data-num="7"><strong>Transbordo:</strong> “Quer falar com a atendente? Transfiro agora com o resumo do que você já pediu.”</div>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <h2>Stack técnico (sem programação pesada)</h2>
+  </div>
+  <table>
+    <thead><tr><th>Camada</th><th>Ferramenta sugerida</th><th>Para quê</th></tr></thead>
+    <tbody>
+      <tr><td>Mensageria</td><td>WhatsApp Business API (ManyChat, Typebot, Wati ou similar)</td><td>Receber e enviar mensagens no WhatsApp da loja</td></tr>
+      <tr><td>Inteligência</td><td>IA com base de conhecimento (RAG)</td><td>Ler catálogo, preços, tamanhos, famílias olfativas e responder naturalmente</td></tr>
+      <tr><td>Agendamento</td><td>Google Agenda da loja</td><td>Marcar horário de visita na loja física</td></tr>
+      <tr><td>Qualificação</td><td>Fluxo de perguntas no bot</td><td>Coletar nome, interesse, tamanho, ocasião, orçamento</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-header">
+    <span class="section-number">06</span>
+    <h2>Proposta comercial (modelo para enviar ao lojista)</h2>
+  </div>
+  <div class="card">
+    <p><strong>Para:</strong> [Nome da loja]</p>
+    <p><strong>De:</strong> [Seu nome] — Agentes de IA para WhatsApp</p>
+    <p><strong>Data:</strong> [data]</p>
+    <p><strong>Objetivo:</strong> Automatizar o atendimento por WhatsApp da [loja], respondendo clientes, indicando produtos e agendando visitas.</p>
+    <ul>
+      <li><strong>Implantação única: R$ 3.000</strong></li>
+      <li>Setup do agente de IA conectado ao WhatsApp Business da loja.</li>
+      <li>Treinamento com catálogo de roupas e perfumes da loja.</li>
+      <li>Fluxo de recomendação por categoria, tamanho e família olfativa.</li>
+      <li>Integração com Google Agenda para agendamento de visitas.</li>
+      <li>Qualificação de leads e transbordo para atendente humano.</li>
+    </ul>
+    <p><strong>Mensalidade de suporte: R$ [valor]/mês</strong></p>
+    <ul>
+      <li>Atualização de preços, coleções e novos perfumes.</li>
+      <li>Ajuste de respostas com base nas dúvidas reais dos clientes.</li>
+      <li>Relatório mensal de conversas e leads gerados.</li>
+    </ul>
+    <p><strong>Prazo de implantação:</strong> até 7 dias úteis após aprovação.</p>
+    <p class="small">Após a implantação, o agente atende enquanto você foca na loja e nas vendas presenciais.</p>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">07</span>
+    <h2>Cronograma de 30 dias</h2>
+  </div>
+
+  <div class="week">
+    <h3>Semana 1 — Lista e piloto</h3>
+    <ul>
+      <li>Encontre 10 lojas de roupas/perfumes em Campinas com WhatsApp visível.</li>
+      <li>Escolha 1 loja para o piloto (ofereça desconto em troca de depoimento e vídeo de prova).</li>
+      <li>Monte a base de conhecimento da loja piloto (roupas + perfumes).</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 2 — Case pronto</h3>
+    <ul>
+      <li>Grave tela do agente respondendo no WhatsApp da loja piloto.</li>
+      <li>Colete depoimento do dono da loja.</li>
+      <li>Monta proposta comercial (modelo acima).</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 3 — Prospecção ativa</h3>
+    <ul>
+      <li>Envie o script de primeiro contato para as 10 lojas da lista.</li>
+      <li>Seguimento em 3 dias para quem não respondeu.</li>
+      <li>Meta: 5 reuniões agendadas.</li>
+    </ul>
+  </div>
+
+  <div class="week">
+    <h3>Semana 4 — Fechamento</h3>
+    <ul>
+      <li>Reuniões com os interessados (presencial ou chamada de vídeo).</li>
+      <li>Feche pelo menos 2–3 implantações pagas até 20/12/2026.</li>
+      <li>Com o piloto + 2–3 fechados, você já tem 3–4 casos para usar como prova.</li>
+    </ul>
+  </div>
+
+  <div class="callout">
+    <strong>O desafio não é a tecnologia.</strong> É a prospecção. Espere bater em 30–50 lojas para fechar 10. Comece com um piloto, transforme em case, e use esse case para os próximos 9.
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">08</span>
+    <h2>Próximos 7 dias (checklist)</h2>
+  </div>
+  <ol>
+    <li>Buscar 10 lojas de roupas/perfumes em Campinas (Instagram e Google Maps).</li>
+    <li>Anotar nome, WhatsApp e responsável de cada uma.</li>
+    <li>Escolher 1 loja para o piloto e enviar o script de primeiro contato.</li>
+    <li>Oferecer o piloto para as 3 que responderem com interesse.</li>
+    <li>Montar a base de conhecimento da loja piloto (catálogo, preços, tamanhos, perfumes).</li>
+  </ol>
+
+  <footer>
+    Fontes: pesquisa de mercado Brasil 2026 (plataformas de agente WhatsApp e produtos digitais). Valores referenciais — confirme com cada fornecedor antes de precificar.
+  </footer>
+</main>
+</body>
+</html>

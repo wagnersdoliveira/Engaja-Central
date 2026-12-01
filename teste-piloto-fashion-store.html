@@ -1,0 +1,197 @@
+<title>Teste Piloto Grátis — Agente WhatsApp Fashion Store</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --accent: #F574AC;
+  --accent-dark: #B8336A;
+  --surface: #f8fafc;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --fg: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #F574AC;
+    --accent-dark: #ff8fc1;
+    --surface: #111827;
+    --border: #1f2937;
+    --card: #111827;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #F574AC;
+  --accent-dark: #ff8fc1;
+  --surface: #111827;
+  --border: #1f2937;
+  --card: #111827;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Poppins, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding-block: 2rem max(16px, env(safe-area-inset-top, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: Poppins, sans-serif; line-height: 1.25; text-wrap: balance; margin-top: 0; }
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.75rem; }
+h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem; }
+p { margin: 0 0 1rem 0; }
+.small { font-size: 0.875rem; color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875rem; }
+.section { max-width: 720px; margin: 0 auto 3rem auto; }
+.tag { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.8rem; font-weight: 600; color: var(--fg); margin-bottom: 1rem; }
+.money { font-family: Poppins, sans-serif; font-size: 2rem; font-weight: 700; color: var(--accent-dark); }
+.grid { display: grid; gap: 1rem; }
+@media (min-width: 640px) { .grid-cols-2 { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.card h3 { margin-top: 0; }
+ol, ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+li { margin-bottom: 0.5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.script { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin: 1rem 0; }
+.script p { margin: 0.5rem 0; }
+.script .who { font-weight: 700; color: var(--accent-dark); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.week { border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem; }
+.week h3 { margin: 0 0 0.75rem 0; color: var(--accent-dark); }
+.callout { border-left: 4px solid var(--accent); background: var(--surface); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+.callout p:last-child { margin-bottom: 0; }
+.kb { border: 1px solid var(--border); border-radius: 10px; padding: 1rem; background: var(--surface); }
+.kb h4 { margin: 0 0 0.5rem 0; font-size: 0.9rem; color: var(--accent-dark); }
+.kb ul { margin: 0; }
+.pendente { color: var(--accent-dark); font-weight: 700; }
+.footer { border-top: 1px solid var(--border); padding-top: 2rem; color: var(--muted); font-size: 0.9rem; max-width: 720px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<main class="section">
+  <h1>Teste Piloto Grátis — Fashion Store</h1>
+  <p class="small">Agente de IA no WhatsApp da Fashion Store Campinas · Teste rápido sem custo para validar antes de fechar plano pago</p>
+
+  <div class="tag">Marca: Fashion Store Campinas (@fashion_store_campinas)</div>
+  <div class="tag">WhatsApp: (19) 97129-8930</div>
+  <div class="tag">Teste: gratuito · sem mensalidade durante o piloto</div>
+
+  <div class="callout">
+    <strong>Status:</strong> plano de teste pronto. <span class="pendente">NÃO está ativo ainda</span> — depende de número dedicado, VPS e conexão WhatsApp Business API.
+  </div>
+
+  <div class="card">
+    <h2>O que o teste gratuito inclui</h2>
+    <ul>
+      <li>Agente de IA respondendo automaticamente no WhatsApp da Fashion Store.</li>
+      <li>Base de conhecimento com produtos reais da loja (revenda Boticário, Quem Disse, Berenice? e moda íntima).</li>
+      <li>Fluxo de recomendação por categoria e ocasião.</li>
+      <li>Qualificação de leads (nome, interesse, contato).</li>
+      <li>Transbordo para atendente humano quando o cliente quiser falar com a loja.</li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <h2>Base de conhecimento (preencher com dados reais da loja)</h2>
+  </div>
+
+  <div class="kb">
+    <h4>Produtos (ciclo vigente — preços pendentes de confirmação pela loja)</h4>
+    <ul>
+      <li>Revenda Boticário: <span class="pendente">[lista e preços do ciclo atual]</span></li>
+      <li>Quem Disse, Berenice?: <span class="pendente">[lista e preços do ciclo atual]</span></li>
+      <li>Moda íntima: <span class="pendente">[lista e preços do ciclo atual]</span></li>
+      <li>Formas de pagamento: <span class="pendente">[Pix, cartão, boleto?]</span></li>
+      <li>Frete e entrega (regiões de Campinas): <span class="pendente">[valor do frete, grátis acima de X?]</span></li>
+      <li>Política de troca e devolução: <span class="pendente">[prazo e condições]</span></li>
+      <li>Horário de funcionamento: <span class="pendente">[ex: 9h às 19h]</span></li>
+      <li>Endereço da loja física: <span class="pendente">[endereço]</span></li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <h2>Fluxo de conversa do agente</h2>
+  </div>
+
+  <div class="flow">
+    <div class="step" data-num="1"><strong>Saudação:</strong> “Oi! Seja bem-vinda(o) à Fashion Store Campinas. Em que posso ajudar hoje? Perfumes, maquiagem ou moda íntima?”</div>
+    <div class="step" data-num="2"><strong>Se perfumes/maquiagem:</strong> “Qual ocasião? Dia a dia, trabalho, festa ou presente? E qual faixa de preço você procura?”</div>
+    <div class="step" data-num="3"><strong>Se moda íntima:</strong> “Qual peça? Sutiã, calcinha, conjunto ou pijama? E o tamanho que você costuma usar?”</div>
+    <div class="step" data-num="4"><strong>Recomendação:</strong> o agente sugere 2 a 3 produtos com preço (ciclo vigente), disponibilidade e link para fechar pelo WhatsApp.</div>
+    <div class="step" data-num="5"><strong>Agendamento/visita:</strong> “Quer passar na loja para ver pessoalmente? Te agendo um horário.”</div>
+    <div class="step" data-num="6"><strong>Qualificação:</strong> coleta nome, telefone e interesse para a loja entrar em contato.</div>
+    <div class="step" data-num="7"><strong>Transbordo:</strong> “Quer falar com a atendente da loja? Transfiro agora com o resumo do que você já pediu.”</div>
+  </div>
+
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <h2>O que você já tem (custo ≈ R$ 0)</h2>
+  </div>
+  <ul>
+    <li><strong>OmniRoute local:</strong> IA rodando em `192.168.0.22:20128` — não paga API externa por cliente.</li>
+    <li><strong>WhatsApp da loja:</strong> (19) 97129-8930 (número existente da Fashion Store).</li>
+    <li><strong>Identidade da marca:</strong> cores, tom e regras da skill marca-fashion-store já carregadas.</li>
+  </ul>
+
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <h2>O que falta para ativar o teste (seu bolso)</h2>
+  </div>
+  <table>
+    <thead><tr><th>Item</th><th>Custo mensal estimado</th><th>Nota</th></tr></thead>
+    <tbody>
+      <tr><td>Servidor VPS (self-hosted)</td><td>R$ 55–70</td><td>Um servidor atende várias lojas; dividindo, custa pouco por cliente</td></tr>
+      <tr><td>Número virtual dedicado</td><td>R$ 11–33</td><td>Obrigatório para WhatsApp Business API; não pode ser o número pessoal</td></tr>
+      <tr><td>Mensagens Meta (WhatsApp API)</td><td>R$ 0*</td><td>*Primeiras 1.000 mensagens de serviço grátis por mês; depois R$ 0,035 cada</td></tr>
+      <tr><td>Plataforma de bot (Typebot self-hosted)</td><td>R$ 0</td><td>Instalado no seu VPS, sem assinatura em dólar</td></tr>
+      <tr><td>IA (OmniRoute local)</td><td>R$ 0</td><td>Já rodando no seu servidor</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Durante o teste piloto, você pode absorver esses custos ou combinar com a loja quem paga o número e o servidor. Após o teste, entra o plano pago (implantação R$ 3.000 + mensalidade de suporte).</p>
+
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <h2>Próximos passos para ativar o piloto</h2>
+  </div>
+  <ol>
+    <li>Confirmar com a Fashion Store (Wagner e esposa) se querem participar do teste gratuito.</li>
+    <li>Preencher a base de conhecimento acima com preços reais do ciclo vigente (não inventar preços antigos).</li>
+    <li>Alugar um VPS no Brasil (R$ 55–70/mês).</li>
+    <li>Comprar um número virtual dedicado para o WhatsApp Business API (R$ 11–33/mês).</li>
+    <li>Instalar Evolution API + Typebot/n8n no VPS e conectar ao OmniRoute local.</li>
+    <li>Cadastrar o número da Fashion Store na API e ativar o fluxo de conversa.</li>
+    <li>Fazer um teste real: enviar uma mensagem para o número e verificar se o agente responde.</li>
+  </ol>
+
+  <div class="callout">
+    <strong>Regras da marca Fashion Store (obrigatório):</strong>
+    <ul>
+      <li>Usar sempre fotos reais dos produtos; nunca produto gerado por IA.</li>
+      <li>Preço só do ciclo vigente — muda a cada ciclo, não reutilizar preço antigo.</li>
+      <li>Toda peça passa pela revisão do Wagner (e da esposa dele) antes de publicar.</li>
+      <li>Nunca citar marcas PMG aqui.</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    Fonte: identidade da marca Fashion Store Campinas (skill marca-fashion-store) e pesquisa de preços de mercado Brasil 2026. Valores de VPS, número virtual e Meta são referencias — confirme antes de contratar.
+  </footer>
+</main>
+</body>
+</html>

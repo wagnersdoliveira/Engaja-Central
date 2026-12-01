@@ -1,0 +1,21 @@
+{
+    // Área de trabalho do Engaja. Abra SEMPRE por este arquivo (duplo clique ou
+    // Arquivo > Abrir Área de Trabalho do Arquivo...): o VS Code volta com o mesmo layout.
+    // Estas configurações valem só aqui e não são desfeitas pela sincronização de configurações.
+    "folders": [
+        { "path": ".", "name": "Engaja-Central" }
+    ],
+    "settings": {
+        "workbench.secondarySideBar.defaultVisibility": "visible",
+        "workbench.activityBar.location": "top",
+        "workbench.startupEditor": "none",
+        "workbench.browser.openLocalhostLinks": true,
+        "livePreview.openPreviewTarget": "Embedded Preview",
+        "chat.disableAIFeatures": true,
+        "files.exclude": {
+            "**/venv": true,
+            "**/__pycache__": true,
+            "**/.DS_Store": true
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "smart-engaja-studio",
+  "version": "2.0.0",
+  "description": "Central de Produção e Gestão - Engaja Empresas",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "engaja",
+    "marketing",
+    "studio",
+    "producao"
+  ],
+  "author": "Wagner Oliveira — Engaja Empresas",
+  "license": "MIT",
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "browser": true,
+      "node": true
+    },
+    "extends": [
+      "eslint:recommended",
+      "plugin:vue/recommended"
+    ],
+    "parserOptions": {
+      "ecmaVersion": 2020,
+      "sourceType": "module"
+    }
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "^9.33.0"
+  }
+}

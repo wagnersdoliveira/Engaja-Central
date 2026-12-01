@@ -1,0 +1,220 @@
+{
+  "_sobre": "Presets de marca usados por engaja.py (cards, reels, slides). Cores em hex medidas nas artes reais em 21/10/2026; guia completo em ~/Documents/Engaja-Central/marcas/<marca>/guia.md. 'provisorio': true = ainda há pendência a confirmar com o Wagner.",
+  "engaja": {
+    "nome": "Engaja Empresas",
+    "handle": "@engajaempresas",
+    "selo": "ENGAJA EMPRESAS",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#11152A",
+        "titulo": "#FFFFFF",
+        "texto": "#E7E8F2",
+        "destaque": "#8B5CF6",
+        "detalhe": "#A78BFA"
+      },
+      "claro": {
+        "fundo": "#F4F5F2",
+        "titulo": "#11152A",
+        "texto": "#202936",
+        "destaque": "#6D4AB8",
+        "detalhe": "#8B5CF6"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "DMSans-Variable.ttf",
+    "fonte_titulo_peso": "ExtraBold",
+    "fonte_texto": "DMSans-Variable.ttf",
+    "fonte_video": "Poppins-Bold.ttf",
+    "elemento": "barra",
+    "tom": "Simples, profissional, humano e direto, na 2a pessoa (você). Diagnóstico de negócio para pequenos negócios e prestadores de serviço, nunca dica genérica. Ganchos 'Seu cliente...' / 'Você ainda está...', nunca 'X dicas para'. Uma ideia por slide. Semana: segunda=Dor, quarta=Solução, sexta=Decisão, às 07h. CTA de conversão ao menos 1x/semana ('Manda IDENTIDADE/ANÁLISE no direct', 'Peça seu diagnóstico pelo WhatsApp. Link na bio.'). 9 hashtags com #EngajaEmpresas. Sem clichês, sem excesso de emoji, sem promessa de resultado. Nunca inventar prova social, cases ou números; preços iguais ao site. Projeto conceitual deve ser identificado como tal.",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/engaja/logo/engaja-logo-colorido-transparente.png",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/engaja/logo/engaja-logo-branco-transparente.png"
+  },
+  "wagner": {
+    "nome": "Wagner Oliveira",
+    "handle": "@wagneroliveiramusic",
+    "selo": "W.O · VOZ & PROPÓSITO",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#0E1422",
+        "titulo": "#F0EDE4",
+        "texto": "#C9CCD3",
+        "destaque": "#C9A24B",
+        "detalhe": "#C9A24B"
+      },
+      "claro": {
+        "fundo": "#F5F1E8",
+        "titulo": "#242424",
+        "texto": "#4A4740",
+        "destaque": "#647C8C",
+        "detalhe": "#B69A62"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "PlayfairDisplay-Variable.ttf",
+    "fonte_titulo_peso": "Bold",
+    "fonte_texto": "DMSans-Variable.ttf",
+    "fonte_video": "Poppins-SemiBold.ttf",
+    "elemento": "colchete",
+    "tom": "Acolhedor, didático, inspirador e autêntico. Fé, música, voz e propósito. Nunca inventar testemunho, história pessoal ou fala que o Wagner não disse. Evitar tom institucional e clichês gospel.",
+    "logo_claro": null,
+    "logo_escuro": null
+  },
+  "smartcare": {
+    "nome": "Smart Care Campinas",
+    "handle": "@smartcare.campinas",
+    "selo": "SMART CARE",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#0D1A2C",
+        "titulo": "#FFFFFF",
+        "texto": "#D0D9E7",
+        "destaque": "#18D0E0",
+        "detalhe": "#3BB8A6"
+      },
+      "claro": {
+        "fundo": "#F5F5F5",
+        "titulo": "#122B4E",
+        "texto": "#334155",
+        "destaque": "#04B1A5",
+        "detalhe": "#122B4E"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "Poppins-Bold.ttf",
+    "fonte_titulo_peso": "Bold",
+    "fonte_texto": "Poppins-Regular.ttf",
+    "fonte_video": "Poppins-Bold.ttf",
+    "elemento": "barra",
+    "tom": "Assistência técnica de computadores, notebooks e Mac (Windows, macOS, Linux) em Campinas e região: suporte remoto e diagnóstico, formatação, otimização, softwares, segurança/vírus e backup, com atendimento presencial/em domicílio quando necessário. Público: pessoas físicas, autônomos e pequenas empresas sem TI. Tom profissional, direto, didático e humano: gancho de situação real, lista curta de causas/passos, ressalva honesta ('a viabilidade depende de avaliação'), CTA para chamar no WhatsApp e explicar o problema. Poucos emojis (📲). Nunca falar de celular/tablet, nunca usar 'condomínio', nunca inventar preço, prazo, garantia ou estatística. Assinatura: 'Smart Care — Seu computador em boas mãos!' + 8–10 hashtags locais (#InformaticaCampinas #SuporteTecnicoCampinas #Campinas #SmartCare).",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/smartcare/logo/smartcare-logo-colorido.png",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/smartcare/logo/smartcare-logo-branco.png",
+    "contato": "WhatsApp (19) 98182-1478 · Campinas e região"
+  },
+  "graca": {
+    "nome": "O Poder da Graça",
+    "handle": "@opoderda_graca",
+    "selo": "O PODER DA GRAÇA",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#0E0E0E",
+        "titulo": "#FFFFFF",
+        "texto": "#D6D6D6",
+        "destaque": "#F5C451",
+        "detalhe": "#A8A8A8"
+      },
+      "claro": {
+        "fundo": "#F5C451",
+        "titulo": "#0E0E0E",
+        "texto": "#0E0E0E",
+        "destaque": "#0E0E0E",
+        "detalhe": "#0E0E0E"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "Montserrat-Variable.ttf",
+    "fonte_titulo_peso": "ExtraBold",
+    "fonte_texto": "Montserrat-Variable.ttf",
+    "fonte_video": "Montserrat-Variable.ttf",
+    "elemento": "linha",
+    "tom": "Acolhedor, libertador e simples, em 2ª pessoa (você). Graça antes da mudança, sem culpa, legalismo, sensacionalismo ou promessa de cura/prosperidade. SEMPRE referência bíblica correta (livro, capítulo, versículo e versão quando citar literalmente); NUNCA versículo inventado nem paráfrase entre aspas como se fosse citação. Em temas emocionais, lembrar de buscar alguém de confiança ou profissional de saúde. CTA: comentar palavra-chave (GRAÇA, JESUS, ORAÇÃO), mandar ORAÇÃO no direct, salvar e enviar. 4-5 hashtags.",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/graca/logo/graca-logo-faixa-pequena-transparente.png",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/graca/logo/graca-selo-aro-dourado-transparente.png"
+  },
+  "fashion": {
+    "nome": "Fashion Store Campinas",
+    "handle": "@fashion_store_campinas",
+    "selo": "FASHION STORE CAMPINAS",
+    "contato": "WhatsApp (19) 97129-8930 · fale com a Dany",
+    "provisorio": false,
+    "estilos": {
+      "claro": {
+        "fundo": "#FBE7D7",
+        "titulo": "#AA4A4A",
+        "texto": "#552525",
+        "destaque": "#F574AC",
+        "detalhe": "#AA4A4A"
+      },
+      "escuro": {
+        "fundo": "#552525",
+        "titulo": "#FBE7D7",
+        "texto": "#FED6E1",
+        "destaque": "#F574AC",
+        "detalhe": "#FAAEC8"
+      }
+    },
+    "estilo_padrao": "claro",
+    "fonte_titulo": "Poppins-Regular.ttf",
+    "fonte_texto": "Poppins-Regular.ttf",
+    "fonte_video": "Poppins-SemiBold.ttf",
+    "elemento": "barra",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/fashion/logo/fashion-store-logo-transparente.png",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/fashion/logo/fashion-store-logo-transparente.png",
+    "tom": "Loja local de Campinas (revendedora autônoma Grupo Boticário + moda íntima). Vende por Direct, WhatsApp e loja online 'Minha Loja' do Boticário. Tom próximo, feminino, acolhedor e humanizado - a Dany aparece como pessoa por trás da loja. Produtos: perfumaria/cosméticos O Boticário e Eudora (~60%), moda íntima (~35%), alguns infantis. Frases curtas e calorosas, como nas artes já feitas ('Cuide da sua pele como ela merece!', 'Ela vai se apaixonar!', 'Me chame no direct!'). Toda legenda termina com como comprar: 'Chame no Direct ou no WhatsApp (19) 97129-8930 - fale com a Dany'. Nunca inventar preço, desconto, estoque, prazo de entrega ou depoimento; usar só o que for informado. Não reproduzir logos/artes oficiais do Boticário/Eudora como se fossem da loja. Perfil iniciante (≈50 seguidores): priorizar Reels, prova social real, bastidores e a vendedora em cena; separar campanhas por nicho (perfumaria x moda íntima).",
+    "fonte_titulo_peso": "Bold"
+  },
+  "namira": {
+    "nome": "Na Mira de Campinas",
+    "handle": "@namiradecampinas",
+    "selo": "NA MIRA DE CAMPINAS",
+    "provisorio": false,
+    "estilos": {
+      "escuro": {
+        "fundo": "#122052",
+        "titulo": "#FFFFFF",
+        "texto": "#E2E5E6",
+        "destaque": "#004AAD",
+        "detalhe": "#FFFFFF"
+      },
+      "claro": {
+        "fundo": "#F7F7F7",
+        "titulo": "#121A20",
+        "texto": "#121A20",
+        "destaque": "#004AAD",
+        "detalhe": "#1800AD"
+      }
+    },
+    "estilo_padrao": "claro",
+    "fonte_titulo": "Montserrat-Variable.ttf",
+    "fonte_titulo_peso": "ExtraBold",
+    "fonte_texto": "DMSans-Variable.ttf",
+    "fonte_video": "Poppins-Bold.ttf",
+    "elemento": "colchete",
+    "tom": "Perfil de notícias locais de Campinas e região. Linguagem direta, informativa e próxima, sem sensacionalismo. REGRA FIXA: toda notícia SEMPRE com fonte, link e data na legenda (e 'Fonte: X · DD/MM' no card quando couber); NUNCA boato, print sem origem ou informação sem fonte. Etiqueta 'Notícias' e CTA 'Leia a legenda' / 'siga nosso perfil e fique bem informado'. Fotos reais de Campinas; foto ilustrativa ou vídeo de IA deve ser identificado. Não recriar o logotipo (fonte typewriter): usar a imagem do selo.",
+    "logo_claro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/namira/logo/namira-icone-mira-transparente.png",
+    "logo_escuro": "/Users/wagnerpmg/Documents/Engaja-Central/marcas/namira/logo/namira-icone-mira-transparente.png"
+  },
+  "pmg": {
+    "nome": "PMG Group",
+    "handle": "@pmggroup",
+    "selo": "pmg GROUP",
+    "provisorio": false,
+    "unidades": {
+      "group": "#2D5BFF",
+      "flexo": "#E6007E",
+      "tizza": "#00B8E6",
+      "narrow": "#1E5BD8",
+      "vp": "#0E7C7B"
+    },
+    "estilos": {
+      "escuro": {
+        "fundo": "#0A1633",
+        "fundo2": "#14285C",
+        "titulo": "#FFFFFF",
+        "texto": "#C9D3EA",
+        "destaque": "#2D5BFF",
+        "detalhe": "#2D5BFF"
+      }
+    },
+    "estilo_padrao": "escuro",
+    "fonte_titulo": "Anton-Regular.ttf",
+    "fonte_texto": "Poppins-Regular.ttf",
+    "fonte_video": "Poppins-Bold.ttf",
+    "elemento": "pontos",
+    "tom": "B2B, técnico e confiável: tecnologia e engenharia para impressão flexográfica. Autoridade, clareza, dados reais. Logotipo 'pmg' sempre minúsculo. Fundos navy (nunca cinza). Use a cor da unidade (--unidade flexo|tizza|narrow|vp|group)."
+  }
+}

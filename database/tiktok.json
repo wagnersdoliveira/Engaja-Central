@@ -1,0 +1,22 @@
+{
+    "contas": [
+        {
+            "id": 1,
+            "nome": "Engaja Empresas",
+            "handle": "engajaempresas",
+            "nicho": "Marketing e Negocios",
+            "adicionado_em": "2026-11-07 01:02:41"
+        }
+    ],
+    "videos": [
+        {
+            "id": 1,
+            "handle": "ENGAJAEMPRESAS",
+            "titulo": "3 Dicas de Automacao para Empresas",
+            "data_agendada": "2026-11-10",
+            "status": "Planejado",
+            "criado_em": "2026-11-07 01:02:42"
+        }
+    ],
+    "metricas": []
+}

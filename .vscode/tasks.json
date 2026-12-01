@@ -1,0 +1,41 @@
+{
+  // Atalhos do gerador de vídeo em desenho animado (E:\Engaja-Central\_ferramentas\desenho-animado)
+  // Uso: abra um roteiro .json e aperte Ctrl+Shift+B (gera o vídeo) — ou Terminal > Executar Tarefa...
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🎬 Vídeo desenho: GERAR vídeo do roteiro aberto",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "E:\\Engaja-Central\\_ferramentas\\desenho-animado\\gerar-desenho.ps1", "-Roteiro", "${file}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "🎬 Vídeo desenho: PRÉVIA rápida do roteiro aberto",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "E:\\Engaja-Central\\_ferramentas\\desenho-animado\\gerar-desenho.ps1", "-Roteiro", "${file}", "-Previa"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "🎬 Vídeo desenho: NOVO roteiro (a partir do modelo)",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-Command",
+        "$d='E:\\Engaja-Central\\producao\\videos\\roteiros'; New-Item -ItemType Directory -Force $d | Out-Null; $f=Join-Path $d ('roteiro-' + (Get-Date -Format 'yyyy-MM-dd-HHmm') + '.json'); Copy-Item 'E:\\Engaja-Central\\_ferramentas\\desenho-animado\\exemplos\\modelo-roteiro.json' $f; code $f; Write-Host ('Novo roteiro: ' + $f)"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "🎬 Vídeo desenho: abrir catálogo de cenas (manual)",
+      "type": "shell",
+      "command": "code",
+      "args": ["E:\\Engaja-Central\\.claude\\skills\\video-desenho\\SKILL.md"],
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": []
+    }
+  ]
+}

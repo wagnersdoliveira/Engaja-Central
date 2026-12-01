@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1080px;
+    height: 1350px;
+    background-color: transparent;
+  }
+  .card {
+    width: 1080px;
+    height: 1350px;
+    background-image: url('file:///Users/wagnerpmg/Library/Mobile Documents/com~apple~CloudDocs/Engaja-Central/marcas/fashion/fotos-dany/dany-03.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(17,21,42,0.7) 0%, rgba(17,21,42,0.25) 40%, rgba(17,21,42,0.25) 60%, rgba(17,21,42,0.85) 100%);
+    z-index: 1;
+  }
+  .top-bar, .bottom-content {
+    position: relative;
+    z-index: 10;
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 60px;
+  }
+  .brand {
+    background-color: #F782AC;
+    color: #11152A;
+    font-weight: 800;
+    font-size: 26px;
+    letter-spacing: 2px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-transform: uppercase;
+  }
+  .badge {
+    background-color: #FFFFFF;
+    color: #11152A;
+    font-weight: 700;
+    font-size: 24px;
+    padding: 12px 30px;
+    border-radius: 35px;
+    letter-spacing: 1px;
+  }
+  .bottom-content {
+    padding: 0 60px 60px 60px;
+  }
+  .title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 20px 0;
+    color: #FFFFFF;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+  }
+  .title i {
+    font-family: Georgia, serif;
+    color: #F782AC;
+    font-weight: normal;
+  }
+  .subtitle {
+    font-size: 32px;
+    color: #FBE7D7;
+    margin-bottom: 45px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+  }
+  .footer-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 40px;
+  }
+  .whatsapp-number {
+    font-size: 30px;
+    color: #FFFFFF;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+  }
+  .cta-btn {
+    background-color: #F782AC;
+    color: #11152A;
+    font-size: 30px;
+    font-weight: 800;
+    padding: 20px 40px;
+    border-radius: 40px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="overlay"></div>
+    <div class="top-bar">
+      <div class="brand">Fashion Store</div>
+      <div class="badge">Atendimento VIP</div>
+    </div>
+
+    <div class="bottom-content">
+      <h1 class="title">Quem faz o seu <i>cuidado</i> acontecer por aqui</h1>
+      <div class="subtitle">Produtos originais, carinho em cada entrega e você sempre em primeiro lugar.</div>
+      <div class="footer-cta">
+        <div class="whatsapp-number">WhatsApp (19) 97129-8930</div>
+        <div class="cta-btn">Falar com a Dany</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

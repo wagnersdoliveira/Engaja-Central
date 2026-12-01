@@ -1,0 +1,3 @@
+# Lista de canais ou URLs do YouTube para extração de conteúdo
+# Cole uma URL por linha (ex: https://www.youtube.com/@CanalExemplo)
+https://www.youtube.com/@wagnervocal

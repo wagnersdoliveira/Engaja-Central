@@ -1,0 +1,11 @@
+{
+  "enabledPlugins": {
+    "frontend-design@anthropic-plugin-directory": true
+  },
+  "permissions": {
+    "allow": [
+      "mcp__brave__browser_fill_form",
+      "mcp__brave__browser_click"
+    ]
+  }
+}
